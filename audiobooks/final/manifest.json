@@ -1,43 +1,45 @@
 {
  "Chemistry": {
-  "file": "Chemistry-G11-Q2FE-pages-1-112.mp3",
-  "size": 21140182,
-  "seconds": 5193.072,
+  "file": "Chemistry-G11-Q2FE-pages-1-143.mp3",
+  "size": 33478117,
+  "seconds": 7813.44,
   "segments": [
    {
     "label": "Pages 1-82: Unit 1 and Unit 2 to the start of covalent bonding (older narration)",
     "start_s": 0.0,
-    "seconds": 2677.296,
-    "packets": 111554,
+    "seconds": 2665.656,
+    "packets": 111069,
     "source_files": [
      "Chemistry-G11-full-complete.mp3"
     ]
    },
    {
     "label": "Pages 83-92: covalent bonding, Lewis structures, resonance (full detail)",
-    "start_s": 2677.296,
-    "seconds": 737.904,
-    "packets": 30746,
+    "start_s": 2665.656,
+    "seconds": 726.96,
+    "packets": 30290,
     "source_files": [
      "Chemistry-G11-Q2FE-full-detail-p83-92.mp3"
     ],
-    "contents_file": "text/Chemistry-full-p83-92-scripts/_email-body.txt"
+    "contents_file": "text/Chemistry-full-p83-92-scripts/_email-body.txt",
+    "contents_shift_s": -4.3
    },
    {
     "label": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)",
-    "start_s": 3415.2,
-    "seconds": 880.92,
-    "packets": 36705,
+    "start_s": 3392.616,
+    "seconds": 871.632,
+    "packets": 36318,
     "source_files": [
      "Chemistry-G11-Q2FE-full-detail-p93-101.mp3"
     ],
-    "contents_file": "text/Chemistry-full-p93-101-scripts/_email-body.txt"
+    "contents_file": "text/Chemistry-full-p93-101-scripts/_email-body.txt",
+    "contents_shift_s": -4.25
    },
    {
     "label": "Pages 102-112: molecules with lone pairs, molecular polarity, intermolecular forces, metallic bonding to the electron-sea model (full detail)",
-    "start_s": 4296.12,
-    "seconds": 896.952,
-    "packets": 37373,
+    "start_s": 4264.248,
+    "seconds": 887.28,
+    "packets": 36970,
     "source_files": [
      "CHF3-01.mp3",
      "CHF3-02.mp3",
@@ -51,18 +53,90 @@
      "CHF3-10.mp3"
     ],
     "clip_starts_s": [
-     4296.12,
-     4383.816,
-     4467.624,
-     4559.016,
-     4650.624,
-     4741.632,
-     4828.32,
-     4921.368,
-     5007.072,
-     5099.136
+     4264.248,
+     4348.176,
+     4431.984,
+     4523.376,
+     4614.984,
+     4705.992,
+     4792.68,
+     4885.728,
+     4971.432,
+     5063.496
     ],
-    "contents_file": "text/Chemistry-full-p102-112-scripts/_round-notes.txt"
+    "contents_file": "text/Chemistry-full-p102-112-scripts/_round-notes.txt",
+    "contents_shift_s": -3.77
+   },
+   {
+    "label": "Pages 113-143: properties of metals, chemical bonding theories (valence bond theory, hybridization, molecular orbital theory), types of crystal, unit summary and key terms (full detail)",
+    "start_s": 5151.528,
+    "seconds": 2661.912,
+    "packets": 110913,
+    "source_files": [
+     "CHF4-01.mp3",
+     "CHF4-02.mp3",
+     "CHF4-03.mp3",
+     "CHF4-04.mp3",
+     "CHF4-05.mp3",
+     "CHF4-06.mp3",
+     "CHF4-07.mp3",
+     "CHF4-08.mp3",
+     "CHF4-09.mp3",
+     "CHF4-10.mp3",
+     "CHF5-01.mp3",
+     "CHF5-02.mp3",
+     "CHF5-03.mp3",
+     "CHF5-04.mp3",
+     "CHF5-05.mp3",
+     "CHF5-06.mp3",
+     "CHF5-07.mp3",
+     "CHF5-08.mp3",
+     "CHF5-09.mp3",
+     "CHF5-10.mp3",
+     "CHF6-01.mp3",
+     "CHF6-02.mp3",
+     "CHF6-03.mp3",
+     "CHF6-04.mp3",
+     "CHF6-05.mp3",
+     "CHF6-06.mp3",
+     "CHF6-07.mp3",
+     "CHF6-08.mp3",
+     "CHF6-09.mp3",
+     "CHF6-10.mp3"
+    ],
+    "clip_starts_s": [
+     5151.528,
+     5244.648,
+     5329.824,
+     5410.056,
+     5499.792,
+     5594.52,
+     5688.048,
+     5775.984,
+     5868.768,
+     5954.664,
+     6052.944,
+     6138.264,
+     6233.472,
+     6321.672,
+     6417.72,
+     6498.36,
+     6583.752,
+     6678.696,
+     6762.936,
+     6849.264,
+     6939.384,
+     7026.84,
+     7115.784,
+     7210.368,
+     7303.2,
+     7394.976,
+     7484.424,
+     7577.688,
+     7654.2,
+     7726.248
+    ],
+    "contents_file": "text/Chemistry-full-p113-143-scripts/_notes-p113-143.txt"
    }
   ],
   "chapters": [
@@ -75,33 +149,65 @@
     "title": "Pages 63-82: Unit 2 Chemical bonding - ionic bonding, start of covalent bonding (older narration)"
    },
    {
-    "start_s": 2677.3,
+    "start_s": 2665.66,
     "title": "Pages 83-92: covalent bonding, Lewis structures, resonance (full detail)"
    },
    {
-    "start_s": 3415.2,
+    "start_s": 3392.62,
     "title": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)"
    },
    {
-    "start_s": 4296.12,
+    "start_s": 4264.25,
     "title": "Pages 102-103: molecules with lone pairs (SO2, NH3, H2O, SF4), VSEPR guidelines (full detail)"
    },
    {
-    "start_s": 4514.02,
+    "start_s": 4478.38,
     "title": "Pages 104-106: molecular shape and molecular polarity (full detail)"
    },
    {
-    "start_s": 4753.49,
+    "start_s": 4717.85,
     "title": "Pages 107-110: 2.3.2 Intermolecular forces (full detail)"
    },
    {
-    "start_s": 5052.46,
+    "start_s": 5016.82,
     "title": "Pages 111-112: 2.4 Metallic bonding, electron-sea model (full detail)"
+   },
+   {
+    "start_s": 5151.53,
+    "title": "Page 113: 2.4.3 Properties of metals and bonding (full detail)"
+   },
+   {
+    "start_s": 5269.37,
+    "title": "Pages 114-118: 2.5 Chemical bonding theories; 2.5.1 Valence bond theory, sigma and pi bonds (full detail)"
+   },
+   {
+    "start_s": 5640.42,
+    "title": "Pages 119-124: Hybridization of orbitals - sp, sp2, sp3 (full detail)"
+   },
+   {
+    "start_s": 6218.47,
+    "title": "Pages 124-127: Hybridization with d orbitals - sp3d, sp3d2; Example 2.6 (full detail)"
+   },
+   {
+    "start_s": 6548.46,
+    "title": "Pages 128-130: Multiple bonds and hybridization - ethene, acetylene (full detail)"
+   },
+   {
+    "start_s": 6777.86,
+    "title": "Pages 131-135: 2.5.2 Molecular orbital theory, bond order, Example 2.7, magnetic properties (full detail)"
+   },
+   {
+    "start_s": 7340.5,
+    "title": "Pages 135-138: 2.6 Types of crystal - ionic, molecular, covalent network, metallic (full detail)"
+   },
+   {
+    "start_s": 7654.2,
+    "title": "Pages 140-143: Unit 2 summary and key terms (full detail; the review exercise on pages 142-143 is not read)"
    }
   ],
   "exam_range": "1-143",
-  "pages": "1-112",
-  "complete": false
+  "pages": "1-143",
+  "complete": true
  },
  "Biology": {
   "file": "Biology-G11-Q2FE-pages-1-141.mp3",

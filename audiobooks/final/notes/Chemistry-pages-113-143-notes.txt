@@ -1,0 +1,194 @@
+Grade 11 Chemistry - notes for pages 113-143 (the last FULL DETAIL section of the single Chemistry file)
+
+Textbook pages 113-143: Unit 2 from section 2.4.3 Properties of Metals and Bonding to the end of the unit: section 2.5 Chemical Bonding Theories (2.5.1 valence bond theory with sigma and pi bonds and the hybridization of orbitals: sp, sp2, sp3, sp3d, sp3d2, multiple bonds in ethene and acetylene; 2.5.2 molecular orbital theory with bond order, the order of the orbital energies, Example 2.7 and magnetic properties), section 2.6 Types of Crystal, the unit summary and the key terms.
+In the file Chemistry-G11-Q2FE-pages-1-143.mp3 this section runs from 1:25:52 to 2:10:13 (44 min 22 s) and ends the audiobook. It follows pages 102-112 without any announcement in between.
+
+WHAT KIND OF NARRATION THIS IS
+- Basis: the real textbook pages - the page text, plus the page images of pages 113 to 141 for every figure, orbital diagram and formula.
+- Depth: 331 sentences, 7,407 spoken words. Rule: only non-content parts are left out; from the content, every detail and every specific term is spoken.
+- How formulas are spoken: letter by letter ("B e C l 2", "s p 3 d 2", "A B 5 E"); orbitals as "sigma 1 s", "sigma star 1 s", "pi 2 p y", "pi star 2 p z" (the voice often says "zed" for z); an electron count after the orbital as a plain number ("sigma 1 s 2" = two electrons in sigma 1s); figure numbers as "Figure two point eighteen".
+- NOT read out (non-content only): the blue in-text questions; Activities 2.21 and 2.22; Exercises 2.11 to 2.18; Group Assignments 2.2 and 2.3; the learning outcomes of sections 2.5 and 2.6; the review exercise on pages 142-143. My own short answers to all of them are at the end of these notes.
+- What I added:
+  * every figure in words (Figures 2.9 to 2.30): which orbitals overlap, the orbital boxes of the ground, excited and hybridized states, the lone pairs marked "lp", the labels on the drawings, the unit cells of NaCl and CsCl, the layers of graphite with the distance of 335 picometres;
+  * the page number at the start of each page and a few linking words ("The next kind is s p 2 hybridization", "Case one is ...", "The fourth and last type is metallic crystals");
+  * numbering words for the unit summary ("in eleven points") and the key terms ("twenty-four of them. The first twelve are ... The other twelve are ...");
+  * one closing sentence at the very end: "Pages 142 and 143 hold the review exercise, which is not read aloud, and this is the end of the Chemistry audiobook, from page 1 to page 143."
+- Notes on the book's own text (read corrected or as printed):
+  * Page 117 "along the two axis between the two nuclei" is read "along the axis between the two nuclei".
+  * Page 120 "linked directly to two other central atoms" is read "two other atoms"; "exited state" is read "excited state".
+  * Pages 121 and 122: the text says the hybrid orbitals overlap "the 2p orbital of chlorine", while Figure 2.15 labels that orbital 3p (3p is right for chlorine). The text is read as printed and the label 3p is named with the figure.
+  * Page 128 "Thus, the hybridized 2p orbitals overlap in a side-by-side fashion" is read "the unhybridized 2 p orbitals" (the pi bond is made by the p orbitals that are NOT hybridized, as the sentence before it says). "N2, SO2, NO3, etc." is read "nitrogen, N 2, sulfur dioxide, S O 2, and N O 3".
+  * Page 129: a sentence without a verb is read "The two linear s p hybrid orbitals of a carbon atom lie in a straight line, and the two unhybridized p orbitals are at perpendicular angles".
+  * Page 131 "the two molecular orbitals result from the addition of the atomic orbitals" is read "from the addition, and from the subtraction" (the next two sentences describe both).
+  * Page 133: "total electrons = 14 or less" is read "with 14 electrons or fewer in total". The orbitals in brackets with an equals sign, (pi 2py = pi 2pz), are read "pi 2 p y and pi 2 p z, which are equal in energy".
+  * Page 134: in the O2 part the symbols pi 2py and pi 2pz are printed in the wrong sentence. Read as: "... the inner shell does not participate in bonding, and the bonding and antibonding 2 s orbitals cancel each other. A sigma bond results from the filling of sigma 2 p x with two electrons. Two half pi bonds arise from the bonding and antibonding pi 2 p y and pi 2 p z orbitals." The line "1 sigma + 1/2 pi + 1/2 pi = 2 bonds are formed" is read "one sigma bond, plus half a pi bond, plus another half a pi bond, gives 2 bonds formed".
+  * Page 135 says "The antibonding pi 2py and pi 2pz orbitals for O2 are singly occupied"; read as printed (they are the pi star orbitals of page 134).
+  * Page 138 "Group IIA" and "Group IA" are spoken "Group 2 A" and "Group 1 A". "Sulphur" and "sulfur" sound the same.
+  * References such as "(Figure 2.9)" inside a sentence are left out where the description of that figure follows directly.
+
+AUDIO CHECK
+I cannot listen to the audio; I transcribed the finished clips by machine, exactly as they are in the file, and compared them with the script sentence by sentence. All 331 sentences are there, in order, with the page markers 113 to 141, sections 2.4.3, 2.5, 2.5.1, 2.5.2 and 2.6, Figures 2.9 to 2.30, Examples 2.6 and 2.7 and every number (29.8 and 2403 degrees Celsius; 180, 120, 109.5, 107, 104.5 and 90 degrees; 1.09 angstroms; the bond orders; 14 and 16 electrons; 335 picometres).
+- Six sentences were recorded a second time and put in the place of the first take, because the voice had misread a number in them. Each one is a complete new sentence, so its tone can differ a little from the sentences around it:
+  1:31:22  "On page 117, Figure 2.10 shows ..." (the number was unclear)
+  1:32:19  "In Figures 2.9, 2.10 and 2.11, head-to-head overlap resulted in sigma bonds." (2.10 had been read as "two point two")
+  1:32:51  "On page 118, Figure 2.12 shows ..." (had been read as "two point two")
+  1:37:50  "Figure 2.14 shows ..." on page 121 (had been read as "two point four")
+  1:39:15  "Figure 2.16 shows ..." (had been read as "two point one sixteen")
+  1:43:16  "On page 124, the bond angle in this case is reduced to 104.5 degrees from 109.5 degrees ..." (the second number had been slurred; it is now spoken "one hundred and nine point five")
+- How some things are spoken: 2403 degrees as "twenty-four hundred and three"; pages 114 and 115 as "one fourteen and one fifteen"; "M O theory" and "V B theory" letter by letter.
+- The clips are joined without re-encoding. The four clips that hold the first five repairs and the clip with the sixth were encoded once more (at 64 kb/s) after the splice.
+
+CONTENTS (time in the file Chemistry-G11-Q2FE-pages-1-143.mp3 - topic - textbook page)
+1:25:52  2.4.3 Properties of metals and bonding - p113
+1:27:25  Gallium; melting points of the alkaline earth and alkali metals - p113
+1:27:49  2.5 Chemical bonding theories: the Lewis model, VSEPR, the two modern theories - p114-115
+1:28:50  2.5.1 Valence bond theory: overlap of orbitals - p115
+1:29:26  The H2 molecule; Figure 2.9; orbital overlap and bond strength - p116
+1:31:22  Figure 2.10 (HF); Figure 2.11 (F2); sigma bonds - p117
+1:32:25  From sigma bonds to pi bonds - p117
+1:32:51  Figure 2.12; pi bonds; double and triple bonds - p118
+1:34:00  Hybridization of orbitals: carbon in the ground and the excited state; sp3 - p119
+1:36:16  Number of hybrid orbitals; sp hybridization, BeCl2, Figure 2.13 - p120
+1:37:49  Figures 2.14 and 2.15 - p121
+1:38:38  sp2 hybridization, BCl3; Figure 2.16 - p121
+1:39:46  Trigonal planar BCl3; Figure 2.17 - p122
+1:40:23  sp3 hybridization: methane - p122
+1:40:53  Figure 2.18 - p122
+1:41:15  Figure 2.19 (methane); ammonia, NH3 - p123
+1:42:38  Figure 2.20 (NH3); water, H2O - p123
+1:43:16  Water: 104.5 degrees, V-shape; Figure 2.21 - p124
+1:43:38  Hybridization of elements involving d orbitals - p124
+1:44:08  Case 1: PCl5, sp3d hybridization - p124
+1:44:23  Figure 2.22 (a) and (b); trigonal bipyramid; equatorial and axial bonds - p125
+1:46:12  Case 2: SF6, sp3d2 hybridization; octahedron; Figure 2.23 - p126
+1:47:33  Hybrid orbitals and VSEPR; the four steps - p127
+1:48:18  Example 2.6: IF5 - p127
+1:49:08  Multiple bonds and hybridization: ethene - p128
+1:50:49  Figures 2.24 and 2.25; acetylene - p129
+1:52:19  Figures 2.26 and 2.27 - p130
+1:52:58  2.5.2 Molecular orbital theory - p131
+1:53:37  Bonding and anti-bonding molecular orbitals; sigma 1s and sigma star 1s - p131
+1:55:39  Electron configuration of diatomic molecules; Figure 2.28 - p132
+1:57:07  Bond order - p132
+1:57:45  Order of energy of the molecular orbitals, two cases - p133
+1:59:05  Example 2.7: H2+ and Li2 - p133
+2:00:10  Example 2.7 continued: He2+ and O2 - p134
+2:01:31  Magnetic properties - p134
+2:01:52  Paramagnetism of O2 - p135
+2:02:21  2.6 Types of crystal: crystalline and amorphous solids - p135
+2:03:15  Ionic crystals; Figure 2.29 - p136
+2:04:05  Molecular crystals - p137
+2:05:05  Covalent network crystals; Figure 2.30, diamond and graphite - p137
+2:05:58  The silicates; a covalent network solid as one giant molecule - p138
+2:06:18  Metallic crystals - p138
+2:07:34  Unit summary - p140
+2:09:32  Key terms - p141
+2:10:01  Closing sentence (pages 142-143, the review exercise, are not read)
+
+MY ANSWERS TO THE PARTS THAT ARE NOT READ (the book has no answer key; these are my own answers - check them with your teacher)
+p113 blue question: To what do malleability and ductility refer?  -> malleable = can be hammered or flattened into sheets; ductile = can be drawn into wires.
+p113 blue question: Why do ionic compounds not conduct when solid, but conduct when dissolved in water?  -> in the solid the ions are locked in the lattice and cannot move; dissolved (or molten) the ions move freely and carry the charge.
+p113 question inside the text (it IS read): Why do metals bend or dent rather than shatter?  -> the layers of metal ions can slide while the electron sea still holds them; in an ionic solid a shift puts like charges next to each other and the crystal splits.
+p114 Activity 2.21:
+  1. Four physical characteristics of a solid metal: shiny (lustre); good conductor of heat and electricity; malleable and ductile; usually strong, dense, with a high melting point.
+  2a. Lithium melts at 179 C but boils at 1317 C: melting does not break the attraction between the cations and the delocalized electrons, boiling does - each cation with its electron has to leave the others.
+  2b. Li 180 C against Be 1287 C: beryllium gives 2+ cations and two valence electrons per atom (and the ion is smaller), so the metallic bond is much stronger.
+  2c. Sodium (the book prints 89 C; the usual value is 98 C) against potassium 63 C: the K+ ion is larger, so its attraction for the electron sea is weaker.
+p114-115: learning outcomes of section 2.5.
+p115 blue question: Which theory explains all aspects of bonding?  -> none alone; molecular orbital theory explains the most (bond order, magnetism), valence bond theory with hybridization gives the simplest picture of shapes.
+p116 blue question: How does the extent of overlap affect bond strength?  -> the greater the overlap, the stronger the bond (said in the text right after).
+p117 Exercise 2.11:
+  1. Cl2: two half-filled 3p orbitals overlap end to end (p-p sigma). HCl: the 1s orbital of H overlaps a half-filled 3p orbital of Cl along the axis (s-p sigma).
+  2. BrCl: a half-filled 4p orbital of Br overlaps a half-filled 3p orbital of Cl end to end.
+p118 blue question: examples of compounds with multiple bonds  -> O2, CO2, ethene C2H4 (double); N2, ethyne C2H2, HCN (triple).
+p118 Activity 2.22:
+  1. A sigma bond is stronger than a pi bond: head-on overlap is larger than sideways overlap.
+  2. Strength: triple > double > single. Length: single > double > triple.
+p119 questions inside the text (they ARE read): carbon "should" form 2 bonds (two unpaired 2p electrons) but really forms 4.
+p120 Exercise 2.12 (which statements are false):
+  1. False - a double bond is one sigma and one pi bond.
+  2. False - a triple bond is one sigma and two pi bonds.
+  3. True - s orbitals always overlap along the axis.
+  4. False - one pi bond holds one pair (two electrons) spread over both lobes.
+  5. False - end-to-end overlap gives a sigma bond with the density on the axis; density above and below the axis is a pi bond.
+p122 blue questions: s- and p-character of an sp2 orbital -> 33.3 percent s, 66.7 percent p; of an sp3 orbital -> 25 percent s, 75 percent p.
+p124 blue question: Why is the HOH angle in water smaller than the HNH angle in ammonia?  -> oxygen has two lone pairs, nitrogen only one; lone pairs repel more strongly than bond pairs, so two lone pairs squeeze the bond pairs closer (104.5 against 107 degrees).
+p124 blue question: Do you expect hybrid orbitals from mixing 3p, 3d and 4s?  -> no. Only orbitals of nearly the same energy mix. 3d is close to 3s and 3p, and also close to 4s and 4p, but 3p lies far below 4s; the usual sets are 3s 3p 3d or 3d 4s 4p.
+p124 Group Assignment 2.2 (table of shapes and hybridization):
+  sp     2 orbitals (one s, one p)            linear, 180                          BeCl2, CO2, C2H2
+  sp2    3 orbitals (one s, two p)            trigonal planar, 120                 BCl3, BF3, SO3, C2H4; with one lone pair bent (SO2)
+  sp3    4 orbitals (one s, three p)          tetrahedral, 109.5                   CH4, NH4+; NH3 pyramidal (107); H2O bent (104.5)
+  sp3d   5 orbitals (one s, three p, one d)   trigonal bipyramidal, 90 and 120     PCl5; SF4 see-saw; ClF3 T-shaped; I3- and XeF2 linear
+  sp3d2  6 orbitals (one s, three p, two d)   octahedral, 90                       SF6; IF5 and BrF5 square pyramidal; XeF4 square planar
+p128 Exercise 2.13:
+  1. sp (two orbitals, linear, 180), sp2 (three, trigonal planar, 120), sp3 (four, tetrahedral, 109.5). Each hybrid orbital is drawn as one large lobe with a small lobe behind it.
+  2. Triiodide ion I3-: the central iodine has five electron pairs (two bond pairs, three lone pairs) -> sp3d; the pairs are arranged as a trigonal bipyramid with the three lone pairs in the equatorial positions, so the ion itself is linear.
+p128 blue question inside the paragraph: Can the hybrid orbital model also describe double and triple bonds?  -> yes: hybrid orbitals make the sigma bonds and the unhybridized p orbitals make the pi bonds (this is what the page goes on to show).
+p129 blue question: Why is rotation easy around a single bond but hard around a multiple bond?  -> a sigma bond is symmetrical around the bond axis, so turning does not change the overlap; turning a double bond would twist the p orbitals apart and break the pi bond.
+p130 Exercise 2.14:
+  1a. NO2: nitrogen is sp2 (two sigma bonds and one orbital holding the single odd electron); the molecule is bent (about 134 degrees).
+  1b. SO3: sulfur is sp2; trigonal planar, 120 degrees.
+  2. Ammonium NH4+: N is sp3, tetrahedral, 109.5 degrees, four equal N-H bonds, 4 sigma and no pi bonds. Sulphate SO4 2-: S is sp3, tetrahedral, 109.5 degrees, four equal S-O bonds (shorter than a single S-O bond), 4 sigma bonds; the Lewis structure with two S=O double bonds has 2 pi bonds, spread over the four oxygen atoms by resonance.
+  3. Sketches: s with s = two overlapping spheres; s with p = a sphere overlapping one lobe on the axis; p with p head-on = two lobes meeting on the axis (all three are sigma); p with p side-on = two parallel dumbbells overlapping above and below the axis (pi).
+p131 blue question: Which theory, VBT or MOT, perfectly explains all aspects of bonding?  -> neither is perfect; MOT explains more (bond order, ions such as H2+, the paramagnetism of O2).
+p131 blue question: What is the advantage of VBT over MOT?  -> it is simpler, keeps the picture of a bond as an electron pair between two atoms, and with hybridization gives molecular shapes and angles directly.
+p132 blue question: Why is MOT better than VBT in explaining covalent bond formation?  -> it treats the electrons as belonging to the whole molecule, so it explains what VBT cannot: bond orders of one half (H2+, He2+), why He2 does not exist, and the paramagnetism of O2.
+p133 Exercise 2.15 (energy diagrams for C2-, C2, C2+; 8 valence electrons in C2, order with the pi 2p pair BELOW sigma 2px):
+  C2  : (sigma 2s)2 (sigma* 2s)2 (pi 2py)2 (pi 2pz)2                      bond order (6 - 2) / 2 = 2, no unpaired electron (diamagnetic)
+  C2- : the extra electron goes into sigma 2px: ... (pi 2p)4 (sigma 2px)1   bond order (7 - 2) / 2 = 2.5, one unpaired electron
+  C2+ : one pi electron is removed: ... (pi 2p)3                           bond order (5 - 2) / 2 = 1.5, one unpaired electron
+  (the inner sigma 1s and sigma* 1s pairs cancel and are left out)
+p134 Exercise 2.16:
+  1. He2: (sigma 1s)2 (sigma* 1s)2, bond order 0 - does not exist.   Be2: ... (sigma 2s)2 (sigma* 2s)2, bond order 0 - does not exist (not stable).
+     B2: ... (pi 2py)1 (pi 2pz)1, bond order 1 - exists, two unpaired electrons (paramagnetic).   C2: ... (pi 2p)4, bond order 2 - exists.
+     N2: ... (pi 2p)4 (sigma 2px)2, bond order 3 - exists, very stable, diamagnetic.
+  2. O2 2- (peroxide, 18 electrons): bond order 1, no unpaired electron.   O2- (superoxide, 17): bond order 1.5, one unpaired electron.
+     O2+ (15): bond order 2.5, one unpaired electron.   NO (15 electrons): bond order 2.5, one unpaired electron.   CO (14, like N2): bond order 3, none unpaired.
+p134 blue question: Can the magnetic properties of diatomic molecules be predicted with VBT?  -> no. VBT pairs all the electrons (O=O), so it wrongly predicts that O2 is diamagnetic; only MOT gives the two unpaired electrons.
+p135 Exercise 2.17:
+  1. CN- (14 electrons, like N2): bond order 3.   CN (13): 2.5.   CN+ (12): 2.
+  2. Besides O2, B2 is paramagnetic (two unpaired electrons in the pi 2p orbitals). (Li2, Be2, C2, N2, F2 have all electrons paired.)
+p135 blue question: Are metals crystalline or amorphous?  -> crystalline: the metal ions are packed in a regular, repeating arrangement.
+p135 blue question: Is there a repetitive pattern in amorphous solids?  -> no, only a short-range order; the long-range repeating pattern is missing (glass, rubber, many plastics).
+p136 blue question: Is ionic bonding intermolecular or intramolecular?  -> neither word really fits: an ionic crystal has no separate molecules; the ionic bond is the force inside the compound itself (a primary bond, like an intramolecular one) and it runs through the whole lattice.
+p136 blue questions: Why do ionic solids not conduct, and why do they conduct when molten or dissolved?  -> in the solid the ions are fixed in the lattice; molten or in solution they are free to move and carry the current. Everyday ionic solids: table salt NaCl, baking soda NaHCO3, limestone or chalk CaCO3, gypsum CaSO4.
+p136 Group Assignment 2.3:
+  1. Model of NaCl: a cube in which Na+ and Cl- alternate in all three directions; every ion has six nearest neighbours of the other kind.
+  2. Ice is crystalline: all its hydrogen bonds are alike, so they all break at one temperature, 0 degrees Celsius. Butter is amorphous (a mixture without regular order): its attractions have many different strengths and give way one after another, so it softens over a range of temperatures.
+p137 sentence inside the text (it IS read): "Compare the strength of intermolecular forces with covalent and ionic bonds."  -> intermolecular forces are far weaker (roughly 1 to 40 kJ per mole) than covalent or ionic bonds (hundreds of kJ per mole).
+p137 blue question: Why do molecular crystals melt much lower than ionic, metallic and network solids?  -> melting only has to overcome the weak forces BETWEEN the molecules, not the strong bonds inside them.
+p137 blue question: Everyday molecular crystals  -> ice, table sugar, dry ice (solid CO2), candle wax, naphthalene (moth balls), iodine.
+p137 blue question: Differences between graphite and diamond  -> diamond: every carbon is sp3 and bonded to four others in a three-dimensional network; very hard, colourless and transparent, does not conduct electricity. Graphite: every carbon is sp2 and bonded to three others in flat layers that are held together only by weak forces (335 pm apart); soft and slippery, black, conducts electricity (delocalized electrons), used as a lubricant and in pencils.
+p139 Exercise 2.18:
+  1. a. SiO2 - network covalent.  b. KCl - ionic.  c. Cu - metallic.  d. CO2 - molecular.  e. C (diamond) - network covalent.
+  2. X (brittle, white, 800 C, conducts only if melted or dissolved, soluble) - ionic.   Y (shiny, malleable, 1100 C, high conductivity, insoluble) - metallic.   Z (hard, colourless, 3550 C, no conductivity, insoluble) - covalent network (these are the values of diamond).
+
+p142-143 REVIEW EXERCISE (not read)
+Part I
+  1. c - sharing of electrons (that is covalent bonding).
+  2. d - AsF5: arsenic has ten electrons around it.
+  3. d - sidewise overlap of two parallel p orbitals.
+  4. d - four: two through its own hydrogen atoms and two through the lone pairs of oxygen.
+  5. a - NO3- is trigonal planar; H3O+, SO3 2- and PF3 are pyramidal.
+  6. b - acetonitrile and acetone are both polar molecules (benzene with ethanol: dipole - induced dipole; KCl with water: ion - dipole; benzene with CCl4: dispersion).
+  7. a - with z as the bond axis, the px orbitals of the two atoms (and likewise the py orbitals) overlap sideways and give pi molecular orbitals. (A px orbital on one atom and a py orbital on the other would not overlap at all - that reading gives d.)
+  8. a - pentagonal bipyramid.
+  9. b - O3: one of the oxygen-oxygen bonds is a coordinate (dative) bond.
+  10. c - SiF4 (in C2H4 the hydrogen atoms have only two electrons).
+  11. c - Van der Waals attraction.
+  12. b - NH3 (1.47 D); NF3 is only 0.23 D, CH4 and CO2 are zero.
+  13. As printed, two options are right: a (SO3, a flat symmetrical triangle) and d (CS2, linear) both have no dipole moment; SO2 and H2S are bent and polar. Ask your teacher which one the key wants.
+  14. d - 90 and 180 degrees.
+  15. d - sp3d: three bond pairs and two lone pairs make five electron pairs (a T-shaped molecule such as ClF3).
+Part II
+  16. Dots = valence electrons. Mg: 2.  Na: 1.  B: 3.  N: 5.  Br: 7.  Be: 2.  Li+: none, written [Li]+.  Cl-: 8, written [Cl]- with four pairs.  O 2-: 8, charge 2-.  Mg 2+: none, charge 2+.  N 3-: 8, charge 3-.
+  17. Sigma bond: head-on overlap along the axis; electron density on the axis between the nuclei; stronger; can stand alone (every single bond) and allows free rotation; made from s, p or hybrid orbitals.
+      Pi bond: sideways overlap of parallel p orbitals; electron density above and below the axis; weaker; exists only together with a sigma bond (double and triple bonds) and blocks rotation; made only from unhybridized p (or d) orbitals.
+  18. The sigma bond is stronger, because head-on overlap is greater and puts the electron density directly between the two nuclei.
+  19. BeH2 is linear (180 degrees): the two equal Be-H bond dipoles point in opposite directions and cancel.
+  20. The electrons of a non-polar molecule are always moving; for an instant they are unevenly spread, which makes an instantaneous dipole. Its field pushes or pulls the electron cloud of the neighbour and so induces a dipole there; the two then attract (London dispersion force).
+  21. In AlCl3 aluminium is sp2 (three bonds, trigonal planar, one empty p orbital). The chloride ion gives a lone pair into that empty orbital (coordinate bond); in AlCl4- aluminium is sp3 (four bonds, tetrahedral).
+  22. Four bond pairs repel each other and move as far apart as possible: in a tetrahedron the angles are 109.5 degrees, in a square only 90 degrees, so the tetrahedron has less repulsion. Carbon's sp3 hybrid orbitals (one s and three p) point to the corners of a tetrahedron; a square plane would need d orbitals (dsp2), which carbon does not have.
+  23. H2O: each O-H bond moment points from H to O; the resultant lies along the bisector of the angle, towards oxygen (1.87 D in the book, page 105).  PCl3: each bond moment points from P to Cl; the resultant lies along the axis of the pyramid, towards the chlorine side.
+      NH3: each bond moment points from H to N; the resultant points along the axis towards nitrogen and its lone pair, which adds to it (1.47 D).  NF3: each bond moment points from N to F; the resultant points towards the fluorine side and is opposed by the lone pair, so it is small (0.23 D).
+  24. SO2: O=S-O and O-S=O (the double bond on either oxygen, a lone pair on sulfur).  NO2: O=N-O and O-N=O, each with the odd electron on nitrogen.  NO3-: three structures, with the N=O double bond on each of the three oxygen atoms in turn; the other two oxygens carry the negative charge.
