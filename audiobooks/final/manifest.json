@@ -1,0 +1,357 @@
+{
+ "Chemistry": {
+  "file": "Chemistry-G11-Q2FE-pages-1-101.mp3",
+  "size": 17185473,
+  "seconds": 4296.12,
+  "segments": [
+   {
+    "label": "Pages 1-82: Unit 1 and Unit 2 to the start of covalent bonding (older narration)",
+    "start_s": 0.0,
+    "seconds": 2677.296,
+    "packets": 111554,
+    "source_files": [
+     "Chemistry-G11-full-complete.mp3"
+    ]
+   },
+   {
+    "label": "Pages 83-92: covalent bonding, Lewis structures, resonance (full detail)",
+    "start_s": 2677.296,
+    "seconds": 737.904,
+    "packets": 30746,
+    "source_files": [
+     "Chemistry-G11-Q2FE-full-detail-p83-92.mp3"
+    ]
+   },
+   {
+    "label": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)",
+    "start_s": 3415.2,
+    "seconds": 880.92,
+    "packets": 36705,
+    "source_files": [
+     "Chemistry-G11-Q2FE-full-detail-p93-101.mp3"
+    ]
+   }
+  ],
+  "chapters": [
+   {
+    "start_s": 0.0,
+    "title": "Pages 1-62: Unit 1 Atomic structure and periodic properties (older narration)"
+   },
+   {
+    "start_s": 1997.95,
+    "title": "Pages 63-82: Unit 2 Chemical bonding - ionic bonding, start of covalent bonding (older narration)"
+   },
+   {
+    "start_s": 2677.3,
+    "title": "Pages 83-92: covalent bonding, Lewis structures, resonance (full detail)"
+   },
+   {
+    "start_s": 3415.2,
+    "title": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)"
+   }
+  ]
+ },
+ "Biology": {
+  "file": "Biology-G11-Q2FE-pages-1-141.mp3",
+  "size": 22224771,
+  "seconds": 5555.88,
+  "segments": [
+   {
+    "label": "Pages 1-72: Units 1 and 2 (older narration)",
+    "start_s": 0.0,
+    "seconds": 4011.192,
+    "packets": 167133,
+    "source_files": [
+     "Biology-G11-full-complete.mp3"
+    ]
+   },
+   {
+    "label": "Pages 73-106: Unit 3 Enzymes (older narration, medium depth)",
+    "start_s": 4011.192,
+    "seconds": 592.752,
+    "packets": 24698,
+    "source_files": [
+     "bio_u3.mp3"
+    ]
+   },
+   {
+    "label": "Pages 107-141: Unit 4 Genetics (condensed)",
+    "start_s": 4603.944,
+    "seconds": 951.936,
+    "packets": 39664,
+    "source_files": [
+     "Biology-G11-Q2FE-part3-p107-141.mp3"
+    ]
+   }
+  ],
+  "chapters": [
+   {
+    "start_s": 0.0,
+    "title": "Pages 1-18: Unit 1 Biology and technology (older narration)"
+   },
+   {
+    "start_s": 937.2,
+    "title": "Pages 19-72: Unit 2 Animals (older narration)"
+   },
+   {
+    "start_s": 4011.19,
+    "title": "Pages 73-106: Unit 3 Enzymes (older narration, medium depth)"
+   },
+   {
+    "start_s": 4603.94,
+    "title": "Pages 107-117: Unit 4 Genetics - 4.1 genetic materials, 4.2 DNA and RNA (condensed)"
+   },
+   {
+    "start_s": 4885.81,
+    "title": "Pages 118-126: 4.3 Cell division (condensed)"
+   },
+   {
+    "start_s": 5110.43,
+    "title": "Pages 127-130: 4.4 Protein synthesis (condensed)"
+   },
+   {
+    "start_s": 5229.38,
+    "title": "Pages 131-139: 4.5 Mendelian inheritance (condensed)"
+   },
+   {
+    "start_s": 5497.77,
+    "title": "Pages 140-141: 4.6 Sex determination (condensed)"
+   }
+  ]
+ },
+ "Agriculture": {
+  "file": "Agriculture-G11-Q2FE-pages-1-100.mp3",
+  "size": 24543251,
+  "seconds": 5937.36,
+  "segments": [
+   {
+    "label": "Pages 1-44: Units 1-3 (older narration)",
+    "start_s": 0.0,
+    "seconds": 3002.76,
+    "packets": 125115,
+    "source_files": [
+     "agri_p1-44.mp3"
+    ]
+   },
+   {
+    "label": "Pages 45-56: Unit 3 summary; Unit 4 section 4.1 (full detail)",
+    "start_s": 3002.76,
+    "seconds": 902.568,
+    "packets": 37607,
+    "source_files": [
+     "Agriculture-G11-Q2FE-full-detail-p45-56.mp3"
+    ]
+   },
+   {
+    "label": "Pages 57-64: Unit 4 sections 4.2, 4.3, 4.4 (full detail)",
+    "start_s": 3905.328,
+    "seconds": 896.04,
+    "packets": 37335,
+    "source_files": [
+     "Agriculture-G11-Q2FE-full-detail-p57-64.mp3"
+    ]
+   },
+   {
+    "label": "Pages 65-67: end of Unit 4 (full detail)",
+    "start_s": 4801.368,
+    "seconds": 185.808,
+    "packets": 7742,
+    "source_files": [
+     "Agriculture-G11-Q2FE-full-detail-p65-67.mp3"
+    ]
+   },
+   {
+    "label": "Pages 68-100: Units 5 and 6 (condensed)",
+    "start_s": 4987.176,
+    "seconds": 950.184,
+    "packets": 39591,
+    "source_files": [
+     "Agriculture-G11-Q2FE-part2-p68-100.mp3"
+    ]
+   }
+  ],
+  "chapters": [
+   {
+    "start_s": 0.0,
+    "title": "Pages 1-44, Unit 1 Introduction to crop production (older narration)"
+   },
+   {
+    "start_s": 1218.57,
+    "title": "Pages 1-44, Unit 2 Field crops production and management (older narration)"
+   },
+   {
+    "start_s": 2358.56,
+    "title": "Pages 1-44, Unit 3 Industrial crops production and management (older narration)"
+   },
+   {
+    "start_s": 3002.76,
+    "title": "Pages 45-56: Unit 3 summary; Unit 4 section 4.1 (full detail)"
+   },
+   {
+    "start_s": 3905.33,
+    "title": "Pages 57-64: Unit 4 sections 4.2, 4.3, 4.4 (full detail)"
+   },
+   {
+    "start_s": 4801.37,
+    "title": "Pages 65-67: end of Unit 4 (full detail)"
+   },
+   {
+    "start_s": 4987.18,
+    "title": "Pages 68-91: Unit 5 Animal feeds and feeding practices (condensed)"
+   },
+   {
+    "start_s": 5636.79,
+    "title": "Pages 92-100: Unit 6 Animal genetics and breeding practices (condensed)"
+   }
+  ]
+ },
+ "ICT": {
+  "file": "ICT-G11-Q2FE-pages-1-79.mp3",
+  "size": 12158429,
+  "seconds": 2946.456,
+  "segments": [
+   {
+    "label": "Pages 1-40: Units 1 and 2 (older narration)",
+    "start_s": 0.0,
+    "seconds": 2012.952,
+    "packets": 83873,
+    "source_files": [
+     "ict_p1-40.mp3"
+    ]
+   },
+   {
+    "label": "Pages 37-79: end of Unit 2, Unit 3, Unit 4 to 4.2 (condensed)",
+    "start_s": 2012.952,
+    "seconds": 933.504,
+    "packets": 38896,
+    "source_files": [
+     "ICT-G11-Q2FE-part2-p37-79.mp3"
+    ]
+   }
+  ],
+  "chapters": [
+   {
+    "start_s": 0.0,
+    "title": "Pages 1-27: Unit 1 Information systems and their applications (older narration)"
+   },
+   {
+    "start_s": 1473.73,
+    "title": "Pages 28-40: Unit 2 Emerging technologies (older narration)"
+   },
+   {
+    "start_s": 2012.95,
+    "title": "Pages 37-50: end of Unit 2 again - AI applications, AR, VR, data science (condensed)"
+   },
+   {
+    "start_s": 2350.45,
+    "title": "Pages 51-75: Unit 3 Database management (condensed)"
+   },
+   {
+    "start_s": 2798.94,
+    "title": "Pages 76-79: Unit 4 Web development (condensed)"
+   }
+  ]
+ },
+ "WebDesign": {
+  "file": "WebDesign-G11-Q2FE-pages-1-339.mp3",
+  "size": 12124315,
+  "seconds": 2409.792,
+  "segments": [
+   {
+    "label": "Module I: Operate personal computer",
+    "start_s": 0.0,
+    "seconds": 996.48,
+    "packets": 41520,
+    "source_files": [
+     "M1-01.mp3",
+     "M1-02.mp3",
+     "M1-03.mp3",
+     "M1-04.mp3",
+     "M1-05.mp3",
+     "M1-06.mp3",
+     "M1-07.mp3",
+     "M1-08.mp3",
+     "M1-09.mp3",
+     "M1-10.mp3",
+     "M1-11.mp3"
+    ]
+   },
+   {
+    "label": "Module II: The Internet and web browsers",
+    "start_s": 996.48,
+    "seconds": 621.072,
+    "packets": 25878,
+    "source_files": [
+     "0006.mp3",
+     "0007.mp3",
+     "0008.mp3",
+     "0009.mp3",
+     "0010.mp3",
+     "0011.mp3",
+     "0012.mp3",
+     "0013.mp3",
+     "0014.mp3",
+     "0015.mp3",
+     "0016.mp3",
+     "0017.mp3",
+     "0018.mp3"
+    ]
+   },
+   {
+    "label": "Module III: Develop professional ethics",
+    "start_s": 1617.552,
+    "seconds": 357.6,
+    "packets": 14900,
+    "source_files": [
+     "M3-01.mp3",
+     "M3-02.mp3",
+     "M3-03.mp3",
+     "M3-04.mp3"
+    ]
+   },
+   {
+    "label": "Module IV: Build web pages using HTML5",
+    "start_s": 1975.152,
+    "seconds": 353.616,
+    "packets": 14734,
+    "source_files": [
+     "M4-01.mp3",
+     "M4-02.mp3",
+     "M4-03.mp3",
+     "M4-04.mp3"
+    ]
+   },
+   {
+    "label": "Closing review",
+    "start_s": 2328.768,
+    "seconds": 81.024,
+    "packets": 3376,
+    "source_files": [
+     "Z-closing.mp3"
+    ]
+   }
+  ],
+  "chapters": [
+   {
+    "start_s": 0.0,
+    "title": "Module I: Operate personal computer"
+   },
+   {
+    "start_s": 996.48,
+    "title": "Module II: The Internet and web browsers"
+   },
+   {
+    "start_s": 1617.55,
+    "title": "Module III: Develop professional ethics"
+   },
+   {
+    "start_s": 1975.15,
+    "title": "Module IV: Build web pages using HTML5"
+   },
+   {
+    "start_s": 2328.77,
+    "title": "Closing review"
+   }
+  ]
+ }
+}
