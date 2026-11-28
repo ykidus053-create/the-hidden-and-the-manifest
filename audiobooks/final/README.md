@@ -6,14 +6,18 @@ support MP3 chapters let you jump between the sections listed below).
 
 | Subject | Exam range | In this file | Length | Size | Download |
 |---|---|---|---|---|---|
-| Chemistry | 1-143 | pages 1-101 so far (pages 102-143 are still being narrated) | 1:11:36 | 17.2 MB | [Chemistry-G11-Q2FE-pages-1-101.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/Chemistry-G11-Q2FE-pages-1-101.mp3) |
+| Chemistry | 1-143 | pages 1-112 so far - NOT finished | 1:26:33 | 21.1 MB | [Chemistry-G11-Q2FE-pages-1-112.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/Chemistry-G11-Q2FE-pages-1-112.mp3) |
 | Biology | 1-141 | pages 1-141, complete | 1:32:36 | 22.2 MB | [Biology-G11-Q2FE-pages-1-141.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/Biology-G11-Q2FE-pages-1-141.mp3) |
 | Agriculture | 1-100 | pages 1-100, complete | 1:38:57 | 24.5 MB | [Agriculture-G11-Q2FE-pages-1-100.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/Agriculture-G11-Q2FE-pages-1-100.mp3) |
 | ICT | 1-79 | pages 1-79, complete | 0:49:06 | 12.2 MB | [ICT-G11-Q2FE-pages-1-79.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/ICT-G11-Q2FE-pages-1-79.mp3) |
-| Web Design and Development | 1-339 | pages 1-339, complete | 0:40:10 | 12.1 MB | [WebDesign-G11-Q2FE-pages-1-339.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/WebDesign-G11-Q2FE-pages-1-339.mp3) |
+| Web Design and Development | 1-339 | pages 1-339, but mostly a summary - not yet from the real textbook | 0:40:10 | 12.1 MB | [WebDesign-G11-Q2FE-pages-1-339.mp3](https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/WebDesign-G11-Q2FE-pages-1-339.mp3) |
 
 To download: open a link above; if the browser starts to play the file instead of saving it, use the player menu
 (three dots) and choose Download, or press and hold the link and choose "Download link".
+
+Notes for the newest sections (what was left out, the drawings as text, my answers to the book's questions):
+
+- [Chemistry-pages-102-112-notes.txt](https://github.com/ykidus053-create/the-hidden-and-the-manifest/blob/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/notes/Chemistry-pages-102-112-notes.txt) - Pages 102-112: molecules with lone pairs, molecular polarity, intermolecular forces, metallic bonding to the electron-sea model (full detail)
 
 ## What is inside each file
 
@@ -22,18 +26,23 @@ Depth words used below:
 - older narration = the detailed narration made before that rule (it also reads activities and review questions); not re-checked line by line.
 - condensed = about one third of the page text; these sections are the ones still to be redone in full detail.
 
-### Chemistry - Chemistry-G11-Q2FE-pages-1-101.mp3 (1:11:36)
+### Chemistry - Chemistry-G11-Q2FE-pages-1-112.mp3 (1:26:33)
 
 ```
 0:00:00  Pages 1-62: Unit 1 Atomic structure and periodic properties (older narration)
 0:33:18  Pages 63-82: Unit 2 Chemical bonding - ionic bonding, start of covalent bonding (older narration)
 0:44:37  Pages 83-92: covalent bonding, Lewis structures, resonance (full detail)
 0:56:55  Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)
-1:11:36  end
+1:11:36  Pages 102-103: molecules with lone pairs (SO2, NH3, H2O, SF4), VSEPR guidelines (full detail)
+1:15:14  Pages 104-106: molecular shape and molecular polarity (full detail)
+1:19:13  Pages 107-110: 2.3.2 Intermolecular forces (full detail)
+1:24:12  Pages 111-112: 2.4 Metallic bonding, electron-sea model (full detail)
+1:26:33  end
 ```
 
-- Pages 102-143 (rest of molecular geometry, intermolecular forces, metallic bonding, bonding theories, types of crystals) are not in the file yet. Each new round will be joined on, and the finished file will be named ...pages-1-143.mp3.
+- NOT FINISHED: pages 113-143 (properties of metals, chemical bonding theories, types of crystal) are not in the file yet. Each new round is joined onto this same file; the finished file will be named ...pages-1-143.mp3.
 - Known small flaw: at 1:00:53 the voice dropped the letter d in "the distance, d, that separates the charge"; the formula "mu equals delta times d" right after it is clear.
+- Repaired spot that may sound slightly cut: at 1:16:03 a short pause was put between "H 2" and "O 2" (the voice had run them together like "H2O2").
 
 Detailed contents of the full-detail sections of Chemistry (time in the file - topic - textbook page):
 
@@ -79,6 +88,25 @@ Detailed contents of the full-detail sections of Chemistry (time in the file - t
 1:10:02  Multiple bonds count as one set: CO2 and acetylene - p101
 1:10:27  Second: central atom with lone pairs; the three repulsions; 1:10:43 their order - p101
 1:10:58  The notation ABxEy; 1:11:22 AB2E - p101
+1:11:40  AB2E, sulfur dioxide: three electron pairs, trigonal planar arrangement, bent shape, angle less than 120 degrees - p102
+1:12:34  AB3E, ammonia: tetrahedral arrangement, trigonal pyramidal geometry - p102
+1:13:04  AB2E2, water: tetrahedral arrangement, bent, 104.5 degrees - p102
+1:13:28  AB4E, sulfur tetrafluoride: trigonal bipyramidal arrangement, equatorial or axial lone pair - p103
+1:14:27  Guidelines for applying the VSEPR model: 1 (1:14:32), 2 (1:14:43), 3 (1:14:57), 4 (1:15:03) - p103
+1:15:14  Molecular shape and molecular polarity - p104
+1:15:44  Bond polarity and dipole moment: polar and non-polar diatomic molecules; molecules of three or more atoms - p104
+1:16:29  Carbon dioxide, linear, mu = 0 D; 1:16:51 water, V-shaped, mu = 1.87 D - p105
+1:17:30  Same shape, different atoms: CCl4 and CHCl3; 1:18:17 their dipole moments, 0 D and 1.02 D - p105-106
+1:18:25  The two isomers of dichloroethene: trans 0 D, cis 1.89 D - p106
+1:19:13  Section 2.3.2 Intermolecular forces in covalent compounds: intramolecular and intermolecular forces - p107
+1:20:14  The three types of attractive force; 1:20:28 van der Waals forces - p108
+1:20:45  Dipole-dipole forces; 1:21:10 the HCl drawing - p108
+1:21:35  Hydrogen bonding; 1:22:11 Example 2.5 - p109
+1:22:26  Dispersion or London forces: temporary dipoles; 1:22:52 the drawing - p109
+1:23:06  London forces defined; 1:23:38 molecular weight; 1:23:42 molecular shape; 1:23:58 the three pentane isomers, 36, 28 and 9.5 degrees Celsius - p110
+1:24:12  Section 2.4 Metallic bonding; 2.4.1 Formation of metallic bonding - p111
+1:24:46  What the strength of the metallic bond depends on - p111
+1:25:07  Section 2.4.2 Electron-sea model; 1:25:38 Figure 2.8; 1:25:49 how the metal is held together; 1:26:12 conduction electrons, heat and electricity - p112
 ```
 
 ### Biology - Biology-G11-Q2FE-pages-1-141.mp3 (1:32:36)
@@ -198,7 +226,7 @@ Detailed contents of the full-detail sections of Agriculture (time in the file -
 0:40:10  end
 ```
 
-- Only Module I parts 1-8 (textbook pages 1-23) follow the real textbook text. Everything after that is a study summary organised by the section titles of the module, because the full text of the later pages was not available to me.
+- NOT YET FROM THE REAL TEXTBOOK: only Module I parts 1-8 (textbook pages 1-23) follow the real textbook text. Everything after that is a study summary organised by the section titles of the module, because I do not have the text of the module beyond printed page 81. It will be redone from the real textbook once the rest of the module PDF is available.
 
 ## What was taken out when the sections were joined
 
@@ -208,4 +236,5 @@ Only talk about the old separate files, so that the single file does not sound l
 - Biology: the 44-second closing remarks of the old Unit 3 file ("That brings us to page 106 ... good luck with your exams").
 - Web Design: the spoken clip numbers ("Clip 0006" to "Clip 0018") and the sentence "Module two follows, in clips numbered 6 to 18". The 13 clips of Module II were re-encoded once (at 64 kb/s) to do this.
 No textbook content was removed. Everything else is joined without re-encoding, so the sound is exactly that of the original sections.
+The full-detail sections still open with "... Grade 11, pages X to Y, in full detail" and close with "That ends pages X to Y": these short sentences mark where each section begins and ends inside the file.
 

@@ -1,0 +1,126 @@
+Grade 11 Chemistry - notes for pages 102-112 (FULL DETAIL section of the single Chemistry file)
+
+Textbook pages 102-112: Unit 2, the rest of section 2.3.1 Molecular Geometry (molecules whose central atom has lone pairs: sulfur dioxide, ammonia, water, sulfur tetrafluoride; the guidelines for applying the VSEPR model), molecular shape and molecular polarity, section 2.3.2 Intermolecular Forces in Covalent Compounds, and section 2.4 Metallic Bonding up to the end of 2.4.2 Electron-Sea Model.
+In the Chemistry file this section runs from 1:11:36 to 1:26:33 (14 min 57 s). It continues straight from pages 93-101 and is made to the same rule: only non-content parts are left out; from the content, every detail and every specific term is spoken.
+
+WHAT KIND OF NARRATION THIS IS
+- Basis: the real textbook pages - the page text, plus the page images of pages 102 to 113 for every drawing and for Figure 2.8.
+- Depth: 115 sentences, 2,351 spoken words. Nothing from the content was shortened.
+- How formulas are spoken: letter by letter ("S O 2", "A B 2 E 2", "C H C l 3"); the dipole moment symbol as "mu" and its unit D as "debye" ("mu equals one point eight seven debye").
+- NOT read out (non-content only): the blue question at the end of page 102; Activity 2.15 and Activity 2.16 (page 104); the ammonia task (page 105); Exercise 2.9 (page 106); Activity 2.17 (page 107); Activity 2.18 (page 108); the blue question on page 109; Exercise 2.10 (page 110); the learning outcomes of section 2.4, Activity 2.19 and the blue question (page 111); Activity 2.20 (page 112); the running page headers. Unlike the earlier sections, the audio does not stop to say "not read here" for each of them. My answers to all of them are below.
+- What I added:
+  * the drawings in words: the Lewis structures of SO2, NH3, H2O and SF4 with their lone pairs; the two SF4 geometries (the book's (a) and (b) are called "the first geometry" and "the second geometry"); the dipole drawings of CO2 and water; the dipole moments printed under the drawings of CCl4 and CHCl3 on page 106 (0 D and 1.02 D - they are not in the running text); the names cis- and trans-dichloroethylene from the drawings; the HCl dipole-dipole drawing; the three hydrogen-bond drawings of Example 2.5; the dispersion-force drawing; the labels of Figure 2.8;
+  * the names carbon monoxide and nitrogen monoxide next to CO and NO;
+  * numbering words: "four guidelines", "Guideline 1" to "Guideline 4", and "depends on two things. First ... Second ..." for the book's 1. and 2. on page 111;
+  * one sentence from a blue question, because it carries a fact that is nowhere else on the page: "The book notes that London forces tend to increase with molecular weight, and asks why."
+- Notes on the book's own text:
+  * Page 106 calls cis- and trans-dichloroethene "constitutional isomers". Read as printed. They are really geometric (cis-trans) isomers: the atoms are joined in the same order and only their arrangement in space differs.
+  * Page 106 writes "dichloroethene" in the text and "dichloroethylene" under the drawings; both are the same compound, 1,2-dichloroethene.
+  * Page 107 calls intermolecular forces "bonds that hold particles together". Read as printed; they are attractions between particles, much weaker than chemical bonds.
+  * Misprints read corrected: "contains of three bonding pairs" (page 102), "Intermolecular force are those bonds" (page 107), "The term van der Waals forces are a general term" (page 108).
+  * The heading "2.4.3 Properties of Metals and Bonding" and Activity 2.20 stand at the bottom of page 112, but the text of 2.4.3 starts on page 113; it belongs to the next section of the audio.
+
+AUDIO CHECK
+I transcribed the finished clips by machine and compared them with the script: all 115 sentences are there, in order, with the page markers 102 to 112, sections 2.3.2, 2.4, 2.4.1 and 2.4.2, Example 2.5, Figure 2.8 and every number (120 degrees; 104.5 degrees; 90, 180, 90 and 120 degrees; mu = 0, 1.87, 0, 1.02, 0 and 1.89 debye; 36, 28 and 9.5 degrees Celsius). I found no omission. I cannot listen to the file myself.
+- One repair: at 1:16:03 the voice read "H 2, O 2 and F 2" without a pause after "H 2", so it sounded like "H2O2 and F2". I inserted a pause of a quarter of a second between "H 2" and "O 2". The spot may sound slightly cut. The book means the three diatomic molecules H2, O2 and F2.
+- Page 111 is spoken as "page one eleven" (1:24:12), and the closing sentence says "pages one oh two to one twelve" (1:26:27).
+
+CONTENTS (time in the file Chemistry-G11-Q2FE-pages-1-112.mp3 - topic - textbook page)
+1:11:36  Opening
+1:11:40  AB2E, sulfur dioxide: three electron pairs, trigonal planar arrangement, bent shape, angle less than 120 degrees - p102
+1:12:34  AB3E, ammonia: tetrahedral arrangement, trigonal pyramidal geometry - p102
+1:13:04  AB2E2, water: tetrahedral arrangement, bent, 104.5 degrees - p102
+1:13:28  AB4E, sulfur tetrafluoride: trigonal bipyramidal arrangement, equatorial or axial lone pair - p103
+1:14:27  Guidelines for applying the VSEPR model: 1 (1:14:32), 2 (1:14:43), 3 (1:14:57), 4 (1:15:03) - p103
+1:15:14  Molecular shape and molecular polarity - p104
+1:15:44  Bond polarity and dipole moment: polar and non-polar diatomic molecules; molecules of three or more atoms - p104
+1:16:29  Carbon dioxide, linear, mu = 0 D; 1:16:51 water, V-shaped, mu = 1.87 D - p105
+1:17:30  Same shape, different atoms: CCl4 and CHCl3; 1:18:17 their dipole moments, 0 D and 1.02 D - p105-106
+1:18:25  The two isomers of dichloroethene: trans 0 D, cis 1.89 D - p106
+1:19:13  Section 2.3.2 Intermolecular forces in covalent compounds: intramolecular and intermolecular forces - p107
+1:20:14  The three types of attractive force; 1:20:28 van der Waals forces - p108
+1:20:45  Dipole-dipole forces; 1:21:10 the HCl drawing - p108
+1:21:35  Hydrogen bonding; 1:22:11 Example 2.5 - p109
+1:22:26  Dispersion or London forces: temporary dipoles; 1:22:52 the drawing - p109
+1:23:06  London forces defined; 1:23:38 molecular weight; 1:23:42 molecular shape; 1:23:58 the three pentane isomers, 36, 28 and 9.5 degrees Celsius - p110
+1:24:12  Section 2.4 Metallic bonding; 2.4.1 Formation of metallic bonding - p111
+1:24:46  What the strength of the metallic bond depends on - p111
+1:25:07  Section 2.4.2 Electron-sea model; 1:25:38 Figure 2.8; 1:25:49 how the metal is held together; 1:26:12 conduction electrons, heat and electricity - p112
+1:26:26  End
+
+THE DRAWINGS AS TEXT (to compare with the pages)
+ p102 SO2:  O=S=O, one lone pair on S, two lone pairs on each O; drawn bent, angle O-S-O less than 120 degrees.
+ p102 NH3:  N with three N-H bonds and one lone pair; trigonal pyramidal.     H2O:  H-O-H with two lone pairs on O; bent, 104.5 degrees.
+ p103 SF4:  S with four S-F bonds and one lone pair; every F has three lone pairs.
+        (a) lone pair in an equatorial position: two neighbours at 90 degrees, two at 120 degrees - the observed structure.
+        (b) lone pair in an axial position: three neighbours at 90 degrees, one at 180 degrees.
+ p103 Lone pairs and shape (pages 101-103 together):
+        AB2E   3 electron pairs   trigonal planar arrangement        bent shape                 SO2
+        AB3E   4 electron pairs   tetrahedral arrangement            trigonal pyramidal         NH3
+        AB2E2  4 electron pairs   tetrahedral arrangement            bent, 104.5 degrees        H2O
+        AB4E   5 electron pairs   trigonal bipyramidal arrangement   lone pair equatorial       SF4
+ p105 CO2:  O(delta-)=C(delta+)=O(delta-), two equal bond dipoles in opposite directions, mu = 0 D.
+ p105 H2O:  each O-H bond dipole points to O; the overall dipole points up through the O atom; mu = 1.87 D.
+ p106 CCl4: four C-Cl bond dipoles that cancel, mu = 0 D.     CHCl3: one Cl replaced by H, mu = 1.02 D.
+ p106 cis-dichloroethylene: both Cl on the same side of C=C, mu = 1.89 D, dipole pointing between the two Cl atoms.
+      trans-dichloroethylene: Cl atoms on opposite sides, mu = 0 D.
+ p108 H(delta+)-Cl(delta-) ..... H(delta+)-Cl(delta-): the dotted line is the dipole-dipole attraction.
+ p109 Example 2.5:  -F: ---- H-O-      -O: ---- H-N-      -N: ---- H-F:      (each marked delta-, delta+, delta-; the dashes are the hydrogen bond)
+ p109 Dispersion forces: symmetrical distribution of electrons -> unsymmetrical distribution (delta+ / delta-) -> two temporary dipoles attract.
+ p108-110 The three forces between neutral molecules:
+        dipole-dipole      between molecules with a permanent dipole; stronger than London forces, weaker than ion-ion attraction
+        hydrogen bond      H bonded to N, O or F, attracted to N, O or F of another molecule; the strongest of the three
+        London/dispersion  temporary dipoles; between all particles; very weak; grow with molecular weight and with area of contact
+        (van der Waals forces = dipole-dipole and London forces together)
+ p110 Boiling points: n-pentane 36 C > 2-methylbutane 28 C > 2,2-dimethylpropane 9.5 C (more points of contact, stronger dispersion forces).
+ p112 Figure 2.8: rows of metal cations (+) inside a "sea" of delocalized electrons.
+
+MY ANSWERS TO THE BOOK'S QUESTIONS (the book prints no answer key; these are my own answers - from the book's text where it gives one, otherwise standard chemistry)
+Blue question, page 102 (why is the angle in water 104.5 degrees and the shape bent?): water has two lone pairs on oxygen. Lone pairs repel more strongly than bonding pairs, so they push the two O-H bonds closer together than the tetrahedral 109.5 degrees. Only two atoms are attached to O, so the shape made by the atoms is bent.
+Activity 2.15, page 104
+ 1. Polarity decides how molecules attract each other, and so their melting and boiling points, what they dissolve in ("like dissolves like") and how they react.
+ 2. No. An unsymmetrical shape gives a dipole only if the bonds themselves are polar. H2O, NH3 and CHCl3 are polar; an unsymmetrical molecule with almost non-polar bonds, such as propane, has almost no dipole moment.
+ 3. When the two bonded atoms have the same (or almost the same) electronegativity, for example H-H, Cl-Cl, or nearly so in C-H.
+Activity 2.16, page 104
+ 1. With an arrow that has a crossed tail: the crossed tail is at the positive end and the head points to the more electronegative atom. The partial charges are written delta+ and delta-.
+ 2. SO2 is bent. Each S-O bond dipole points from S (delta+) to O (delta-). Because the molecule is bent, the two dipoles do not point in opposite directions, so they do not cancel; they add up to a dipole along the line that bisects the O-S-O angle.
+ 3. If H2O were linear, the two equal O-H bond dipoles would point in exactly opposite directions and cancel, as in CO2, and the dipole moment would be zero. It is 1.87 D, so they do not cancel, so the molecule must be bent.
+Task on page 105 (ammonia): NH3 is polar (about 1.47 D). Each N-H bond dipole points from H (delta+) to N (delta-). The molecule is trigonal pyramidal, so the three dipoles do not cancel; the overall dipole points from the three H atoms up through N, toward the lone pair.
+Exercise 2.9, page 106
+ 1. a. COCl2: three electron sets on C, no lone pair - trigonal planar, 120 degrees.
+    b. PCl3: three bonding pairs and one lone pair - trigonal pyramidal; ideal angle 109.5 degrees (the real angle is smaller).
+    c. SF2: two bonding pairs and two lone pairs - bent; ideal angle 109.5 degrees (the real angle is smaller).
+    d. SO4 2-: four electron sets, no lone pair - tetrahedral, 109.5 degrees.
+    e. CS2: two electron sets - linear, 180 degrees.
+ 2. When the central atom has no lone pairs.
+ 3. OF2 < NF3 < CF4 < BF3 < BeF2 (two lone pairs, one lone pair, 109.5, 120, 180 degrees). This is the order VSEPR predicts; the measured angles of OF2 and NF3 are almost equal, about 103 and 102 degrees.
+ 4. PCl5 is trigonal bipyramidal, with angles of 90 and 120 degrees. In the solid, PCl4+ is tetrahedral (109.5 degrees) and PCl6- is octahedral (90 degrees).
+ 5. Work out the shape with VSEPR. If the central atom has no lone pairs and all the surrounding atoms are the same, the bond dipoles cancel and the molecule is non-polar. If the central atom has lone pairs that make the shape unsymmetrical, or the surrounding atoms are not all the same, the bond dipoles do not cancel and the molecule is polar.
+Activity 2.17, page 107
+ 1. Polar molecules attract each other with dipole-dipole forces on top of the London forces, so more energy is needed to separate them.
+ 2. CH4 is non-polar and has only weak London forces. H2O molecules are held together by hydrogen bonds, which are much stronger.
+ 3. C6H5COOH (benzoic acid): its molecules form strong hydrogen bonds and its flat ring packs well (it melts at about 122 degrees Celsius). The other three are liquids.
+ 4. BF3: a small non-polar (trigonal planar) molecule with only weak London forces. NI3 is a solid; PCl3 (polar) and CH3COOH (hydrogen bonds) are liquids.
+Activity 2.18, page 108
+ 1. Dipole-dipole forces, London (dispersion) forces and hydrogen bonding.
+ 2. The cis isomer is polar (1.89 D), so it has dipole-dipole forces as well as London forces; the trans isomer is non-polar (0 D).
+ 3. Compounds in which hydrogen is bonded directly to nitrogen, oxygen or fluorine, such as H2O, NH3, HF and alcohols.
+ 4. The size of the particle (number of electrons, molecular weight) and its shape (the area of contact between molecules).
+ 5. In ice every water molecule is held by hydrogen bonds to four neighbours in an open structure with empty space, so ice is less dense than liquid water, where the molecules are closer together.
+Blue question, page 109: a hydrogen bond is an attraction between molecules (a delta+ hydrogen of one molecule and N, O or F of another). A chemical bond holds atoms together inside a molecule or crystal by sharing or transferring electrons and is many times stronger. Breaking hydrogen bonds changes the physical state, not the substance.
+Blue question, page 110: heavier molecules have more electrons and larger electron clouds, which are distorted more easily, so larger temporary dipoles form.
+Exercise 2.10, page 110
+ 1. a. CH4 - no.  b. CH3CH2OH - yes, between the O-H hydrogen of one molecule and the O of another.  c. the amino acid R-CH(NH2)-COOH - yes, through its N-H and O-H groups.  d. CH3-O-CH3 - not between its own molecules (no H on O); it can only accept hydrogen bonds, for example from water.
+ 2. a. CHCl3: London and dipole-dipole.  b. H2O: London, dipole-dipole and hydrogen bonding.  c. F2: London only.  d. HBr: London and dipole-dipole.
+ 3. a. Hydrogen bonding in both; CH3CH2OH boils higher (larger molecule, stronger London forces).
+    b. London forces in both; cyclohexane boils higher (its compact ring allows more contact between molecules).
+    c. MgCl2: ionic bonding; PCl3: dipole-dipole. MgCl2 boils far higher.
+    d. CH3NH2: hydrogen bonding; CH3F: dipole-dipole. CH3NH2 boils higher.
+ 4. Intramolecular bonds (ionic, covalent, metallic) act within a particle, are strong, and decide the chemical properties. Intermolecular forces act between particles, are much weaker because the charges are smaller and farther apart, and decide physical properties such as melting and boiling point.
+ 5. London forces are the weakest and act between all particles, even non-polar ones. Dipole-dipole forces are stronger and act between polar molecules. Hydrogen bonds are the strongest of the three and need hydrogen bonded to N, O or F.
+Activity 2.19, page 111
+ 1. A metal atom has few valence electrons and a low ionization energy, so it loses electrons easily and forms positive ions; and the element shows the metallic properties (it conducts heat and electricity and is malleable and ductile).
+ 2. Metallic bonds.
+ 3. The valence electrons do not belong to one atom or one bond; they are free to move through the whole structure.
+Blue question, page 111: in an ionic bond electrons are transferred and oppositely charged ions attract each other; in a covalent bond a pair of electrons is shared between two particular atoms; in a metallic bond the valence electrons are shared among all the atoms and hold the metal cations together in a "sea" of electrons.
+Activity 2.20, page 112: the hand on the metal feels colder. Both pieces are at room temperature, but the metal carries heat away from the hand much faster, because its mobile electrons conduct heat; wood is a poor conductor.

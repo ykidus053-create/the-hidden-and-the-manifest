@@ -1,8 +1,8 @@
 {
  "Chemistry": {
-  "file": "Chemistry-G11-Q2FE-pages-1-101.mp3",
-  "size": 17185473,
-  "seconds": 4296.12,
+  "file": "Chemistry-G11-Q2FE-pages-1-112.mp3",
+  "size": 21140182,
+  "seconds": 5193.072,
   "segments": [
    {
     "label": "Pages 1-82: Unit 1 and Unit 2 to the start of covalent bonding (older narration)",
@@ -20,7 +20,8 @@
     "packets": 30746,
     "source_files": [
      "Chemistry-G11-Q2FE-full-detail-p83-92.mp3"
-    ]
+    ],
+    "contents_file": "text/Chemistry-full-p83-92-scripts/_email-body.txt"
    },
    {
     "label": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)",
@@ -29,7 +30,39 @@
     "packets": 36705,
     "source_files": [
      "Chemistry-G11-Q2FE-full-detail-p93-101.mp3"
-    ]
+    ],
+    "contents_file": "text/Chemistry-full-p93-101-scripts/_email-body.txt"
+   },
+   {
+    "label": "Pages 102-112: molecules with lone pairs, molecular polarity, intermolecular forces, metallic bonding to the electron-sea model (full detail)",
+    "start_s": 4296.12,
+    "seconds": 896.952,
+    "packets": 37373,
+    "source_files": [
+     "CHF3-01.mp3",
+     "CHF3-02.mp3",
+     "CHF3-03.mp3",
+     "CHF3-04.mp3",
+     "CHF3-05.mp3",
+     "CHF3-06.mp3",
+     "CHF3-07.mp3",
+     "CHF3-08.mp3",
+     "CHF3-09.mp3",
+     "CHF3-10.mp3"
+    ],
+    "clip_starts_s": [
+     4296.12,
+     4383.816,
+     4467.624,
+     4559.016,
+     4650.624,
+     4741.632,
+     4828.32,
+     4921.368,
+     5007.072,
+     5099.136
+    ],
+    "contents_file": "text/Chemistry-full-p102-112-scripts/_round-notes.txt"
    }
   ],
   "chapters": [
@@ -48,8 +81,27 @@
    {
     "start_s": 3415.2,
     "title": "Pages 93-101: octet-rule exceptions, polarity, covalent properties, VSEPR (full detail)"
+   },
+   {
+    "start_s": 4296.12,
+    "title": "Pages 102-103: molecules with lone pairs (SO2, NH3, H2O, SF4), VSEPR guidelines (full detail)"
+   },
+   {
+    "start_s": 4514.02,
+    "title": "Pages 104-106: molecular shape and molecular polarity (full detail)"
+   },
+   {
+    "start_s": 4753.49,
+    "title": "Pages 107-110: 2.3.2 Intermolecular forces (full detail)"
+   },
+   {
+    "start_s": 5052.46,
+    "title": "Pages 111-112: 2.4 Metallic bonding, electron-sea model (full detail)"
    }
-  ]
+  ],
+  "exam_range": "1-143",
+  "pages": "1-112",
+  "complete": false
  },
  "Biology": {
   "file": "Biology-G11-Q2FE-pages-1-141.mp3",
@@ -117,7 +169,10 @@
     "start_s": 5497.77,
     "title": "Pages 140-141: 4.6 Sex determination (condensed)"
    }
-  ]
+  ],
+  "exam_range": "1-141",
+  "pages": "1-141",
+  "complete": true
  },
  "Agriculture": {
   "file": "Agriculture-G11-Q2FE-pages-1-100.mp3",
@@ -140,7 +195,8 @@
     "packets": 37607,
     "source_files": [
      "Agriculture-G11-Q2FE-full-detail-p45-56.mp3"
-    ]
+    ],
+    "contents_file": "text/Agriculture-full-p45-56-scripts/_email-body.txt"
    },
    {
     "label": "Pages 57-64: Unit 4 sections 4.2, 4.3, 4.4 (full detail)",
@@ -149,7 +205,8 @@
     "packets": 37335,
     "source_files": [
      "Agriculture-G11-Q2FE-full-detail-p57-64.mp3"
-    ]
+    ],
+    "contents_file": "text/Agriculture-full-p57-64-scripts/_email-body.txt"
    },
    {
     "label": "Pages 65-67: end of Unit 4 (full detail)",
@@ -158,7 +215,8 @@
     "packets": 7742,
     "source_files": [
      "Agriculture-G11-Q2FE-full-detail-p65-67.mp3"
-    ]
+    ],
+    "contents_file": "text/Agriculture-full-p65-67-scripts/_email-body.txt"
    },
    {
     "label": "Pages 68-100: Units 5 and 6 (condensed)",
@@ -203,7 +261,10 @@
     "start_s": 5636.79,
     "title": "Pages 92-100: Unit 6 Animal genetics and breeding practices (condensed)"
    }
-  ]
+  ],
+  "exam_range": "1-100",
+  "pages": "1-100",
+  "complete": true
  },
  "ICT": {
   "file": "ICT-G11-Q2FE-pages-1-79.mp3",
@@ -250,7 +311,10 @@
     "start_s": 2798.94,
     "title": "Pages 76-79: Unit 4 Web development (condensed)"
    }
-  ]
+  ],
+  "exam_range": "1-79",
+  "pages": "1-79",
+  "complete": true
  },
  "WebDesign": {
   "file": "WebDesign-G11-Q2FE-pages-1-339.mp3",
@@ -352,6 +416,10 @@
     "start_s": 2328.77,
     "title": "Closing review"
    }
-  ]
+  ],
+  "exam_range": "1-339",
+  "pages": "1-339",
+  "complete": true,
+  "cover": "pages 1-339, but mostly a summary - not yet from the real textbook"
  }
 }
