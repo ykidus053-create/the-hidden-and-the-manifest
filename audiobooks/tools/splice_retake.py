@@ -2,6 +2,7 @@
 """Replace one sentence in a clip by a re-take recorded at the END of a later clip, then cut the re-take off that later clip.
 usage: splice_retake.py <target.mp3> <old start s> <old end s> <carrier.mp3> <retake start s> [--apply]
 Times are approximate (from the alignment); the tool snaps them to the middle of the nearest pause. Without --apply it only reports.
+If <old end> lies within 0.3 s of the end of the target clip, the old sentence is taken to be the LAST one of the clip and is cut to the end.
 Target is re-encoded once (64 kb/s mono 24 kHz); the carrier is cut losslessly (stream copy). Originals go to <dir>/superseded/."""
 import sys, os, subprocess, shutil, numpy as np, imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe(); SR = 24000
@@ -22,8 +23,9 @@ def pauses(x, thr_rel=0.035, minlen=0.12):
     return out
 def nearest(ps, t): return min(ps, key=lambda p: abs((p[0] + p[1]) / 2 - t) if not (p[0] - 0.3 <= t <= p[1] + 0.3) else -1)
 X, C = pcm(tgt), pcm(car); PX, PC = pauses(X), pauses(C)
-pa, pb, pr = nearest(PX, o0), nearest(PX, o1), nearest(PC, r0)
-print(f'target {os.path.basename(tgt)} {len(X)/SR:.2f} s: pause before old sentence {pa[0]:.2f}-{pa[1]:.2f} ({pa[1]-pa[0]:.2f} s), pause after {pb[0]:.2f}-{pb[1]:.2f} ({pb[1]-pb[0]:.2f} s)')
+END = o1 >= len(X) / SR - 0.3                                   # the old sentence is the last one of the target clip
+pa, pr = nearest(PX, o0), nearest(PC, r0); pb = (len(X) / SR, len(X) / SR) if END else nearest(PX, o1)
+print(f'target {os.path.basename(tgt)} {len(X)/SR:.2f} s: pause before old sentence {pa[0]:.2f}-{pa[1]:.2f} ({pa[1]-pa[0]:.2f} s), ' + ('old sentence runs to the end of the clip' if END else f'pause after {pb[0]:.2f}-{pb[1]:.2f} ({pb[1]-pb[0]:.2f} s)'))
 print(f'carrier {os.path.basename(car)} {len(C)/SR:.2f} s: pause before re-take {pr[0]:.2f}-{pr[1]:.2f} ({pr[1]-pr[0]:.2f} s)')
 # speech of the re-take: from 60 ms before its first sound to 120 ms after its last sound
 hop = SR // 200; e = np.array([np.sqrt(np.mean(C[i:i+hop]**2)) for i in range(0, len(C) - hop, hop)]); thr = np.percentile(e, 95) * 0.035
@@ -31,10 +33,11 @@ loud = np.where(e[int(pr[1] * 200) - 2:] >= thr)[0]; last = (int(pr[1] * 200) - 
 rs, re_ = pr[1] - 0.06, min(last + 0.12, len(C) / SR)
 new = C[int(rs * SR):int(re_ * SR)].copy()
 # keep the target's own pauses: cut the old sentence from 60 ms before its first sound to 120 ms after its last sound
-cs, ce = pa[1] - 0.06, pb[0] + 0.12
+cs, ce = pa[1] - 0.06, (len(X) / SR if END else pb[0] + 0.12)
 f = int(0.008 * SR); ramp = np.linspace(0, 1, f)
 new[:f] *= ramp; new[-f:] *= ramp[::-1]
-head, tail = X[:int(cs * SR)].copy(), X[int(ce * SR):].copy(); head[-f:] *= ramp[::-1]; tail[:f] *= ramp
+head, tail = X[:int(cs * SR)].copy(), X[int(ce * SR):].copy(); head[-f:] *= ramp[::-1]
+if len(tail) >= f: tail[:f] *= ramp
 out = np.concatenate([head, new, tail])
 print(f'old sentence {cs:.2f}-{ce:.2f} ({ce-cs:.2f} s) -> re-take {rs:.2f}-{re_:.2f} ({re_-rs:.2f} s); clip {len(X)/SR:.2f} -> {len(out)/SR:.2f} s')
 cut = pr[0] + min(0.35, (pr[1] - pr[0]) / 2)

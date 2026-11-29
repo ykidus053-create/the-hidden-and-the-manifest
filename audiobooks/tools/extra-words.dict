@@ -1,0 +1,14 @@
+# Hand-written phonemes for words that the pocketsphinx en-us dictionary lacks (used by num_check.py).
+ds D IY Z
+subdomains S AH B D OW M EY N Z
+subfolder S AH B F OW L D ER
+subfolders S AH B F OW L D ER Z
+paginating P AE JH AH N EY T IH NG
+checkboxes CH EH K B AA K S AH Z
+dropdown D R AA P D AW N
+scripting S K R IH P T IH NG
+berners B ER N ER Z
+cortana K AO R T AA N AH
+mozilla M OW Z IH L AH
+customizability K AH S T AH M AY Z AH B IH L AH T IY
+tabbed T AE B D
