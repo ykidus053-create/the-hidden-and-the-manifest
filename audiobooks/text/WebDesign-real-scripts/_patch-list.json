@@ -42,5 +42,33 @@
    16.54
   ],
   "retake_text": "Section 3 point 1 point 2, Types of operating systems."
+ },
+ {
+  "id": 5,
+  "state": "pending",
+  "round": 10,
+  "clip": "WDR10-01",
+  "sentence_index": 6,
+  "why": "one of the three Ws is missing: the clip says 'w w dot domain dot com'. Found by tools/word_check.py (the word 'dot' squeezed to 90 ms); whole-sentence scores prefer the reading with two Ws by +295; the third letter slot has the sound pattern of 'dot' (burst, one steady vowel with F1 near 900-1000 Hz, gap).",
+  "old_span_s": [
+   73.84,
+   87.03
+  ],
+  "note": "LAST sentence of the clip (clip length 87.04 s): splice_retake.py cuts to the end of the clip when <old end> is within 0.3 s of it.",
+  "retake_text": "For example, in W W W dot domain dot com slash shoes, the shoes subfolder lies inside the main directory of the website, and like subdomains, subfolders separate website content into logical sections."
+ },
+ {
+  "id": 6,
+  "state": "pending",
+  "round": 10,
+  "clip": "WDR10-07",
+  "sentence_index": 52,
+  "why": "the list item 'U R Ls' is missing: the clip says 'Web protocols, web servers, pages, ...'. Found by tools/word_check.py (u, r at minimum length); whole-sentence scores prefer the reading without 'u r ls' by +410; between 'protocols' and 'servers' there are only 0.43 s, which hold one 'web'.",
+  "old_span_s": [
+   51.87,
+   67.44
+  ],
+  "note": "The whole entry (two sentences) is replaced, because the pause after 'experience.' is only 0.06 s. The re-take says 'the addresses called U R Ls' so that the item is no longer a bare letter group between commas.",
+  "retake_text": "Web protocols, the addresses called U R Ls, web servers, pages, hyperlinks, and browsers shape our online experience. H T T P has a secure version, H T T P S, and the Domain Name System acts as the directory of the Internet, translating human-readable domain names into I P addresses."
  }
 ]

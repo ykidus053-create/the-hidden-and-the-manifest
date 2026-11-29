@@ -1,0 +1,34 @@
+Web Design Module II - round 10, recorded 2026-11-29 as WDR10-01..10 (14:10, 850.3 s after one pause was lengthened; 78 sentences, 13,616 chars).
+Covers: 1.2.4.5 Uniform Resource Locator, continued: top-level domain with generic, country-code and new generic examples (p100), subfolder, slug, URL parameters with keys and values (p101),
+Figure 1.6 URL structure, two parameters, the four uses of parameters (p102; end of section 1.2); 1.3 Introduction to Websites (p103) with the example-website picture; 1.3.1 Purpose of Websites,
+six functions (p103-104); 1.3.2 Web Pages with the HTML5 picture (p104); 1.3.2.1 Web Page Structure and Elements, four items (p104-105); 1.3.3 Types of Websites: static (p105) and dynamic (p106),
+each with three characteristics and typical uses; Unit 1 summary (p107); Unit 2 Web Browsers (p110): overview, key terms, 2.1 Introduction to Web Browsers (p110-111) with Figure 2.1 browser
+architecture; 2.1.1 Evolution of Web Browsers (p111); 2.1.2 Popular Web Browsers (p112-113): picture of six logos, five browsers described, closing remark.
+Round 11 starts on p113 with section 2.2 Navigating and utilizing Web browser features (2.2.1 on p113-114, then 2.2.1.1 Basic Navigation) and should reach p119, the end of the second upload.
+Wording: retold in the narrator's own sentences; every heading, name, number and list item is kept.
+Not read: Self-check 1-2 (p102), Dear Students boxes (p103, 104, 105, 110, 113), Self-check 1-3 (p106), Unit 1 review questions and answer key (p107-109; the narration says so), unit coverage and
+outcome lists (p110), Self-check 2-1 (p113). Pages 106 and 113 carry only the self-check icon, no content picture.
+Book slips: the figure number 1.6 is used twice (URL structure p102, example website p103; narration: "a second figure numbered 1 point 6"); the figure number 2.1 is used twice (browser architecture
+p111, browser logos p112; narration: "again numbered"); the logo picture shows six browsers (with Internet Explorer) while the text describes five; spelling slips in the p110 overview.
+
+Check: all clips decode cleanly, 15.73-16.21 chars/s, 68.9-69.9 dB, no pause above 2 s. Forced alignment places every word of all 78 sentences.
+tools/num_check.py: 56 numbers heard as written, 7 flagged; all 7 settled as CORRECT with whole-sentence scores and tools/sound_pattern.py:
+  page 102 and Figure 1 point 6 (S12): written reading scores best; "six" is hiss-vowel-gap-hiss with no vowel after it (not sixty / sixteen).
+  Section 1.3 (S18), page 112 (S70): an extra "eight" / "two" scores a little higher (+4, +9) but there is no room for it: the vowel of "three" runs straight into the pause, and the
+  slot after "twelve" is silence (40 dB under the speech level). Unit 2 (S56), Figure 2 point 1 (S65): written reading best by 42 and 45 or more.
+  page 113 (S76): scores cannot separate thirteen / thirty; the sound pattern is gap + strong t-hiss + vowel, the same as every reference -teen and unlike every reference -ty (soft t, no hiss).
+  S65 gave NO RESULT in num_check.py because the next heading followed after 0.11 s; scored over both sentences instead.
+Letters: 24 phrases with spelled abbreviations decoded with a free choice among the 26 letter names (sound_pattern.py letters): as written in 19; the others settled with formants -
+  E in "dot E T" (flat F2 near 2900 Hz, no fall as in U), L in "of a T L D" (F3 stays near 3000 Hz, no drop as in R), the middle W of "browser, W W W" (same shape as its neighbours),
+  and two results that only lost the last word at the window edge. NOT provable: O in "mac O S" and "i O S" (the recognizer prefers L; the formants sit in the range of this voice's "oh").
+tools/word_check.py (new; looks for words squeezed to the minimum length, the trace a dropped word leaves in a forced alignment) found TWO REAL OMISSIONS:
+  S6  (WDR10-01, last sentence, 73.84-87.03 s): the clip says "w w dot domain dot com" - one W is missing.
+  S52 (WDR10-07, 51.87-67.44 s): the list item "U R Ls" is missing ("Web protocols, web servers, pages, ...").
+  Both are in ../_patch-list.json as ids 5 and 6 (state pending): re-take in round 11 with pack_dp.py --retakes, then splice_retake.py. The same tool over rounds 1-9 found no omission
+  (only short function words spoken fast: their, have, where, will).
+Pause repair: the heading "Section 2 point 1 point 1" (S66, WDR10-09) followed the previous sentence after 0.11 s; tools/add_pause.py lengthened the pause to 0.7 s (clip re-encoded at 64 kb/s,
+times in _align.json shifted). The same was done for two earlier headings: "Page 9 lists ..." in WDR02-01 (0.14 s) and "Section 1 point 2 point 1 ..." in WDR08-10 (0.10 s).
+Earlier open spots settled in this turn with sound_pattern.py (all CORRECT): "1965 to 1970" in WDR03-02 (seventy: soft t, same as "70 centimeters"); "8 gigabytes" in WDR05-07 (one vowel, then the
+gap: eight); "Page 80" in WDR08-01 and "port 80" in WDR09-05 (two vowels, soft t, no hiss: eighty; "page 18" has gap + hiss + nasal); 192.0.2.1 in WDR09-04 (spoken "one nine two", the same
+pattern as 192.168.1.1: after "nine" a hard t and a vowel whose F2 falls from 2400 to 1900 Hz, as in "two"; "teen" stays flat near 3000 Hz and ends in a nasal).
+Not confirmable: pronunciation of Berners-Lee, Mozilla, Cortana, Lynx, Mosaic.
