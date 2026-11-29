@@ -1,0 +1,17 @@
+Web Design module I - round 3, recorded 2026-11-29 as WDR03-01..10 (110 sentences in the final clips; as recorded 15:10 with two re-take sentences, which were cut off afterwards).
+Covers: input devices (p18 bottom) and output devices (p19); 2.1.1 Generation of computers with the generations table (p20-21); 2.1.2 Characteristics of a computer system (p21-22);
+2.1.3 Classification of computers with the classification figure (p22-23); 2.1.4 Application of computers (p23); 2.2 and 2.2.1 Organization of computer systems with Figure 2.2.1 and the
+ten components (p24-25); 2.2.2 Computer ports and cables with Figure 2.2.2 (p26-27). Round 4 starts at section 2.3 Safe Work Conditions and Procedures (p27 bottom).
+Not read: Practical Work p20, Discussion and Class work boxes p23-24, Self-check 2-1 p27.
+Book slips: a stray Unit 1 sentence under heading 2.1.1 (skipped); "Instigates semiconductor circuits" and "very large scale instigated circuit" (said as printed, with the usual term
+"integrated"); "Closest size" and "programming over heating" (said as printed). The classification is only in the figure (hardware design and input output: analog, digital, hybrid;
+capacity or size: super, main frame, mini, micro; purpose: general, special) - narrated from the figure. Port speeds in Figure 2.2.2 narrated from the figure labels.
+Check: all clips decode cleanly, 15.3-16.3 chars/s, 69.0-70.0 dB; forced alignment places every word of all 110 sentences. Pages 18-27 and sections 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.2, 2.2.1, 2.2.2
+heard correctly; figures 2.1.8, 2.1.9, 2.2.1, 2.2.2 heard correctly (written "Figure 2 point 1 point 8" - this form works); years 1940-1959, 1959-1964, since 1970 heard correctly.
+MIXED EVIDENCE, left as is: "1965 to 1970" in clip 2 - a free year grammar heard "nineteen seventeen" in 4 of 5 windows, a forced choice in context picked "seventy" both times; the same
+year in the next sentence but one is clean. S5 (clip 1) and S17 (clip 2) are spoken fast but complete.
+Round-2 repairs done with this round's re-takes (tools/splice_retake.py): "Figure 2.1.4" in WDR02-08 and "Figure 2.1.7" in WDR02-10 are replaced by the re-takes (now heard as
+"two point one point four / seven" in every window; before: "two point two/three ..."). Those two clips are re-encoded at 64 kb/s; originals in round-02/superseded/.
+The carrier clips WDR03-05 and WDR03-09 were cut losslessly before the re-take; originals in round-03/superseded/. _sentences-as-recorded.py / _plan-as-recorded.json keep the recorded layout.
+NOTE for the final merge: WDR02-08 and WDR02-10 are 64 kb/s while everything else is 32 kb/s - a stream-copy concat of mixed bitrates plays fine (MP3 frames carry their own bitrate), but
+check the merged file's duration by decoding it, not from the header.

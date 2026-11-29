@@ -39,22 +39,26 @@ Figures: render the page (pymupdf get_pixmap(dpi=70).save(png)) and look at it w
 | Round | Clips | Printed pages | Sentences | Length | State |
 |---|---|---|---|---|---|
 | 1 | audio/WebDesign-real/round-01/WDR01-01..10.mp3 | p1 to p8, end of section 1.2.2 Back-end development | 92 | 13:26 (806.2 s) | recorded and checked 2026-11-29 |
-| 2 | audio/WebDesign-real/round-02/WDR02-01..10.mp3 | section 1.2.3 (p8) to the Unit 1 summary (p10); Unit 2 p12 to non-removable storage on p18 | 106 | 14:30 (870.2 s) | recorded and checked 2026-11-29; two figure numbers (2.1.4, 2.1.7) to re-take, see text/WebDesign-real-scripts/_patch-list.json |
-| 3 | - | starts at input devices (p18 bottom); first 10 sentences (input, output, to the end of p19) are already written in text/WebDesign-real-scripts/round-03/_sentences.py; then p20 onward (p20 opens with Practical Work, not read). Put the two re-take sentences of _patch-list.json at the ends of two clips. | - | - | NEXT |
+| 2 | audio/WebDesign-real/round-02/WDR02-01..10.mp3 | section 1.2.3 (p8) to the Unit 1 summary (p10); Unit 2 p12 to non-removable storage on p18 | 106 | 14:32 (872.1 s) | recorded, checked, and repaired 2026-11-29: figure numbers 2.1.4 (clip 8) and 2.1.7 (clip 10) replaced by re-takes; those two clips are 64 kb/s |
+| 3 | audio/WebDesign-real/round-03/WDR03-01..10.mp3 | input devices (p18) to the end of section 2.2.2 Computer ports and cables (p27) | 110 | 14:52 (892.4 s) | recorded and checked 2026-11-29 (re-takes cut off clips 5 and 9); one spot with mixed evidence ("1965 to 1970", clip 2) - see round-03/_round-notes.txt |
+| 4 | - | starts at section 2.3 Safe Work Conditions and Procedures (p27 bottom: operation title / purpose box, then p28-29 the monitor connection steps with figures, p30 2.3.1 General safety guideline ...). Decide whether the operation sheet steps (p27-29) are content: they are a practical procedure with steps - read them (they are the only text of 2.3 before 2.3.1). | - | - | NEXT |
 
 Round 1 check: all 10 clips decode without warnings, MP3 mono 24 kHz 32 kb/s, 15.8-16.2 chars/s, loudness 68.9-69.8 dB. pocketsphinx forced alignment: every word of every sentence placed, in order
 (text/WebDesign-real-scripts/round-01/_align.json has sentence start / end times per clip). Page and section numbers confirmed by free recognition (pages 1-8; 1.1, 1.2, 1.2.1, 1.2.2; 100 / 24 / 76).
 NOT confirmed (forced alignment cannot tell): pronunciation of Vue J S, jQuery, Jango, Laravel, Postgres Q L, Mongo D B, Engine X.
-Running total after round 2: 27:56 of audio, printed p1-18. Estimate: p1-79 needs about 6 more rounds; p1-339 about 25-30 rounds in all. At 32 kb/s a 6.5-7 h file is 94-101 MB and GitHub rejects files over 100 MB - check before the final merge (re-encode lower if needed).
+Running total after round 3: 42:50 of audio, printed p1-27. Estimate: p1-79 needs about 5 more rounds; p1-339 about 25-30 rounds in all. At 32 kb/s a 6.5-7 h file is 94-101 MB and GitHub rejects files over 100 MB - check before the final merge (re-encode lower if needed).
 Voice: voice_id "voice-00" (accepted without a new audition on 2026-11-29).
 Final merge (when all ranges are narrated): ffmpeg concat demuxer, -c copy, ID3 chapters from an FFMETADATA file; replace WebDesign-G11-Q2FE-pages-1-339.mp3; rebuild README.md / manifest.json entries
 for Web Design (the generator make_readme.py was lost in the reset - edit README.md and manifest.json directly or rewrite the generator).
 
 ## Tools (audiobooks/tools/)
+- splice_retake.py <target.mp3> <old start> <old end> <carrier.mp3> <retake start> [--apply]: replaces a sentence by a re-take spoken as the LAST sentence of a later clip (snaps to pauses, 8 ms fades, target re-encoded at 64 kb/s, carrier cut losslessly, originals to superseded/). Run without --apply first. Afterwards remove the re-take sentences from that round's _sentences.py / _plan.json (keep the as-recorded copies).
 - wd_extract.py <pdf> <out.txt>: one text block per printed page.
 - pack.py <_sentences.py> <out dir> <prefix> [N] [LIMIT]: sentences -> N clips of <= LIMIT chars, cut only between sentences; writes <prefix>-NN.txt and _plan.json.
 - ps_align.py <scripts dir> <raw dir> <prefix> <_sentences.py>: pocketsphinx forced alignment per clip; flags sentences whose speed is off. Needs 16 kHz s16le .raw files (ffmpeg -f s16le -ar 16000 -ac 1).
 - Number checks that worked in round 2: a tight JSGF grammar ("figure <digit> [point] <digit> [point] <digit>") over the first 3-4 s of the sentence, and forced-alignment SCORES of alternative readings over the same window (the true reading scores highest when it is clearly spoken). The sentence end in _align.json can be too early for the last sentence words - use the start of the next sentence as the window end.
+- Packing with re-takes: see how round 3 was built (text/WebDesign-real-scripts/round-03/_content.py + the packing code in git history of that turn): content is packed into 10 clips while two clips (never the last) reserve room, and each re-take is appended as the last sentence of its clip.
+- seventy / seventeen and similar pairs: a free grammar without the following words is unreliable; use a forced choice that includes the next two or three words.
 - ps_numbers.py (same args): free recognition of the number words in page / section markers. A window that cuts a word returns None - retry with other window lengths.
 - whisper: NOT available since the reset. Every ggml model found on GitHub by code search is a Git LFS pointer (133 bytes) and LFS downloads are refused for this token; code search allows about 10 requests a minute.
   Lost tools that would have to be rewritten if needed: trsegT.py / verify_global.py (whisper pieces + alignment), mp3frames.py (frame-exact MP3 cuts), chem_final.py, make_readme.py, build.py, append_round.py.

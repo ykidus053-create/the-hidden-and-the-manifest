@@ -1,8 +1,20 @@
 [
- {"id": 1, "state": "pending", "round": 2, "clip": "WDR02-08", "sentence_index": 82,
+ {
+  "id": 1,
+  "state": "done 2026-11-29: re-take spliced in (tools/splice_retake.py), original clip in superseded/",
+  "round": 2,
+  "clip": "WDR02-08",
+  "sentence_index": 82,
   "why": "middle digit of the figure number unclear: forced-alignment scores prefer 'two point two point four' (0.514) over 'two point one point four' (0.463); last digit 4 is right",
-  "retake_text": "Figure 2 point 1 point 4, U S B connectors, shows two grey cable ends, a flat plug on the left and a matching socket on the right."},
- {"id": 2, "state": "pending", "round": 2, "clip": "WDR02-10", "sentence_index": 101,
+  "retake_text": "Figure 2 point 1 point 4, U S B connectors, shows two grey cable ends, a flat plug on the left and a matching socket on the right."
+ },
+ {
+  "id": 2,
+  "state": "done 2026-11-29: re-take spliced in (tools/splice_retake.py), original clip in superseded/",
+  "round": 2,
+  "clip": "WDR02-10",
+  "sentence_index": 101,
   "why": "middle digit of the figure number unclear: scores prefer 'two point two point seven' (0.460) over 'two point one point seven' (0.414); last digit 7 is right",
-  "retake_text": "Figure 2 point 1 point 7, U S B flash drive, shows a small drive with a clear blue body and its silver cap lying beside it."}
+  "retake_text": "Figure 2 point 1 point 7, U S B flash drive, shows a small drive with a clear blue body and its silver cap lying beside it."
+ }
 ]
