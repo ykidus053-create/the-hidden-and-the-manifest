@@ -1,0 +1,14 @@
+Web Design module I - round 4, recorded 2026-11-29 as WDR04-01..10 (14:52, 892.6 s, 102 sentences, 14,274 chars).
+Covers: section 2.3 Safe Work Conditions and Procedures - the operation sheet "connect monitor to the work station" with its six steps and two pictures (p27-29);
+2.3.1 General Safety Guideline with the Health and Safety poster (p29) and the twelve recommendations (p30-31); 2.3.2 Fire Safety Guideline, eight guidelines (p31-33);
+2.3.3 Equipment Protection: 2.3.3.1 ESD protection, 2.3.3.2 types of power fluctuations, 2.3.3.3 power protection devices (p33-34); 2.4 Environment Protection and
+2.4.1 Proper Disposal Procedures, guidelines one to four (p35). Round 5 starts with guideline five on p36 (16 sentences to the end of the Unit 2 summary are already written
+in ../round-05/_sentences.py), then skips the Unit 2 review questions (p37-38) and practical (p39) and goes on with Unit 3 from p40.
+Not read: Self-check 2-2 and 2-3; the "20 min, demonstrate to your trainer" line of the operation sheet.
+Book slips: heading 2.3.1 is printed twice (p29 and p30; narration says page 30 repeats the heading); 2.3.3 opens with "Certainly! Here's a breakdown" (left out).
+Pictures without numbers narrated from the page images: video ports (modern: USB-C, DisplayPort, HDMI; older: DVI, S-Video, VGA), power cord connections, Health and Safety poster.
+Check: all clips decode cleanly, 15.66-16.38 chars/s, 68.9-69.6 dB, longest pause 2.05 s. Forced alignment places every word of all 102 sentences.
+Numbers heard correctly (forced choice with the following words where a bare number was ambiguous): pages 27-35; sections 2.3, 2.3.1, 2.3.2, 2.3.3, 2.3.3.1, 2.3.3.2, 2.3.3.3, 2.4, 2.4.1;
+70 centimeters; the 20 20 20 rule with 20 minutes / 20 feet / 20 seconds. Four-part numbers written as "Section 2 point 3 point 3 point 1" work.
+Flags that were artefacts: S67 slow (a heading of spelled-out numbers); S99 "fast" (the word sanitization is not in the aligner's dictionary; by pauses the sentence takes 4.8 s).
+Nothing to repair. Not confirmable with this tool: pronunciation of musculoskeletal, antistatic, sanitization, DisplayPort.

@@ -15,3 +15,6 @@ Round-2 repairs done with this round's re-takes (tools/splice_retake.py): "Figur
 The carrier clips WDR03-05 and WDR03-09 were cut losslessly before the re-take; originals in round-03/superseded/. _sentences-as-recorded.py / _plan-as-recorded.json keep the recorded layout.
 NOTE for the final merge: WDR02-08 and WDR02-10 are 64 kb/s while everything else is 32 kb/s - a stream-copy concat of mixed bitrates plays fine (MP3 frames carry their own bitrate), but
 check the merged file's duration by decoding it, not from the header.
+Follow-up 2026-11-29 (round 4 turn): by pause detection the sentence "The third generation, from 1965 to 1970, was desk-size, the mini computer" runs 43.7-48.9 s in WDR03-02 and is complete
+(the aligner's sentence borders were shifted; it is not spoken fast). "seventy" versus "seventeen" cannot be separated by this recognizer: a window ending in the pause after the year hears
+"seventy", a long window hears "seventeen"; the same holds for the clean "since 1970". No re-take - it would be judged by the same tool.
