@@ -19,7 +19,7 @@
  },
  {
   "id": 3,
-  "state": "pending",
+  "state": "done 2026-11-29: re-take spliced in (tools/splice_retake.py), original clips in superseded/",
   "round": 5,
   "clip": "WDR05-02",
   "sentence_index": 21,
@@ -32,7 +32,7 @@
  },
  {
   "id": 4,
-  "state": "pending",
+  "state": "done 2026-11-29: re-take spliced in (tools/splice_retake.py), original clips in superseded/",
   "round": 5,
   "clip": "WDR05-04",
   "sentence_index": 36,

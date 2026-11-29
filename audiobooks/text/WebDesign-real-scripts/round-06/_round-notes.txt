@@ -1,0 +1,20 @@
+Web Design module I - round 6, recorded 2026-11-29 as WDR06-01..10 (final clips 14:45, 885.0 s, 106 sentences; as recorded 14:55 with two re-take sentences, cut off afterwards).
+Covers: p50 (multimedia, utility and educational software; 3.2.2 Types of software licensing; 3.2.3 Accessing minimum and maximum hardware and operating system requirements with the
+Windows 10 minimum requirements); p51 (3.2.4 Install, configure and launch office applications; 3.2.5 Update and remove software; 3.3 Installing device drivers; 3.3.1 Drivers and their use;
+3.3.2 Driver installation methods); p52-55 (the two general methods, the Windows 10 guide with method one Windows Update, method two Device Manager, method three manufacturer's website,
+additional tips; 3.3.3 Checking installed drivers and updates); p56 (Unit 3 summary); Unit 4 Operating System Environment from p59: key terms, 4.1 Navigate and use the operating system
+environment (p59-60), 4.2 Desktop Environment (p60-61, all seven components and the customization paragraph).
+Round 7 starts with the 6 sentences already written in ../round-07/_sentences.py (p61: section 4.3 Manage Files and Folders), then p62 onward.
+Not read: Unit 3 practical box and review questions p56-58, unit coverage and outcome list p59.
+Book slips: p52 and p55 print picture captions (Image 1, Image 2, Image 5, "Opens in a new window") without the pictures - the narration says the pictures are not printed;
+the pictures on p53-54 are called "fig 3" and "Image 4". Screenshots narrated from the page images: Device Manager with a camera's Properties (p53), Computer Management / Device Manager
+and the Driver tab (p54), This PC window (p60).
+Check: all clips decode cleanly, 14.81-16.29 chars/s, 68.7-69.6 dB, longest pause 2.00 s. Forced alignment places every word of all 106 sentences (and of the as-recorded clips).
+Numbers heard correctly (grammars with the following words): pages 50-56, 59-61; Unit 3, Unit 4; sections 3.2.2, 3.2.3, 3.2.4, 3.2.5, 3.3, 3.3.1, 3.3.2, 3.3.3, 4.1, 4.2 (three-part numbers
+written as "Section 3 point 2 point 2" - all clean); Windows 10 / 7 / 8 point 1; versions 21 H 2 and 22 H 2; 1 gigahertz; 1 gigabyte for 32-bit, 2 gigabytes for 64-bit; 32 gigabytes;
+Direct X 9; W D D M 1 point 0; 800 by 600; figure 3, image 4, image 5. "page 60": a three-way grammar inserted a 90 ms "two"; the two-way choice sixty / sixteen in context picks "sixty" in
+every window - fine.
+Round-5 repairs done with this round's re-takes (tools/splice_retake.py): "Section 3.1.1" in WDR05-02 and "Section 3.1.2" in WDR05-04 are replaced (re-takes score 0.471 vs 0.344 and
+0.519 vs 0.447 for the true reading; before, the true reading was not the best). Those two clips are now 64 kb/s. Carriers WDR06-04 and WDR06-08 were cut losslessly before the re-take.
+_sentences-as-recorded.py, _plan-as-recorded.json and WDR06-04/08-as-recorded.txt keep the recorded layout. Nothing else to repair.
+Not confirmable with this tool: pronunciation of Moodle, Win Rar, C Cleaner, Nvidia, Realtek, S O C.

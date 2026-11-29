@@ -16,3 +16,5 @@ Tool fix (tools/ps_align.py): a number that is spoken as several words used to s
 "unknown left out" label could name the wrong word; years were aligned digit by digit. Fixed (tokens() keeps each number with its words; 1965 -> nineteen sixty five, 2004 -> two thousand four).
 Rounds 1-5 were re-run with the fixed tool: same result as before (round 2 clips 6, 7, 10 still lose the final word at the clip edge - checked by free recognition earlier).
 Not confirmable with this tool: pronunciation of mac O S, Unix, BIOS, U E F I, My S Q L, Corel Draw, Mozilla.
+Follow-up 2026-11-29 (round 6 turn): both open headings were re-recorded in round 6 and spliced in (WDR05-02 at 80.2 s, WDR05-04 at 13.4 s); they now read "three point one point one" and
+"three point one point two" in every test. Original clips: git history (commit of the round-6 turn, folder round-05/superseded/).
