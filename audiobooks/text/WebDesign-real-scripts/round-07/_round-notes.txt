@@ -1,0 +1,23 @@
+Web Design - round 7, recorded 2026-11-29 as WDR07-01..10 (12:50, 770.1 s, 104 sentences, 12,332 chars). This round FINISHES the uploaded PDF (printed pages 1-79).
+Covers Module I p61-68: 4.3 Manage Files and Folders; 4.3.1 create, copy, paste, move, delete (two pictures on p62, steps on p63); 4.3.2 search files and folders; basic system
+information (p63, printed without a heading of its own); 4.4 Uninstalling and removing applications; 4.5 Create and manage user accounts (p64); 4.6 Essential keyboard shortcuts - the
+whole table, all 41 rows in five groups (p65-66); 4.7 Windows system tools and applications: 4.7.1 system utility tools, 4.7.2 accessibility tools, 4.7.3 basic built-in applications
+(p66-67); Unit 4 summary (p68). Then Module II p77-79: module description, the five units and five learning outcomes (p77); Unit 1 overview, key terms, 1.1 Introduction to the
+Internet (p78); 1.1.1 Defining the internet, Figure 1.1, and the heading plus first sentence of 1.1.2 History of the Internet (p79).
+NEXT RANGE starts with the sentence that begins at the bottom of p79 and is cut off by the end of the PDF: "On October 29, 1969, an organization called ARPANET (Advanced Research Projects ..." (continues on p80).
+Wording: from this round on the narration RETELLS the pages in the narrator's own sentences (every heading, step, shortcut, list item and number is kept; short definitions may be quoted).
+Not read: group work box p64, practical work p67, teacher note and review questions p68-70, answer key p71-75, references p76, the Module II title and contents pages, module
+instructions p77, unit coverage and outcomes p78, the two Dear Students boxes p79.
+Book slips: the system-information part on p63 has no heading (the unit coverage list calls it Access Basic system information); the callout on p62 says "past" for Paste; section numbers in
+the body (4.1 Navigate..., 4.2 Desktop Environment, 4.3 Manage Files...) differ from the unit coverage list on p59; the table says Windows key + Shift + S saves the screenshot to a file.
+Check: all clips decode cleanly, 15.72-16.26 chars/s, 68.8-69.8 dB. Forced alignment places every word of all 104 sentences (clips 06 and 08 by the last-word-off method; their tails
+"has five of them built in" and "and evaluate information on the internet" were confirmed by a forced tail grammar).
+Numbers heard correctly (grammars with the following words): pages 62-68, 76-79; sections 4.3, 4.3.1, 4.3.2, 4.4, 4.5, 4.6, 4.7, 4.7.1, 4.7.2, 4.7.3, 1.1, 1.1.1, 1.1.2; Unit 4, Unit 1,
+Module one / two; Windows 10; M S info 32; F 4 (twice), F 2 (twice), F 5; Figure 1 point 1.
+Shortcut letters: M, S, X, Y, I, U, L, F, R, D came out right in a forced choice. The sound-alike letters (E, C, V, Z, B, and A against "eight") CANNOT be told apart by this recognizer
+(it picked wrong ones as often as right ones), so they are unconfirmed. The script helps the listener with "V as in Victor", "Z as in zebra" and "the letter A", and each key is named
+together with what it does.
+Edit after recording: WDR07-10 had a 3.0 s pause before the heading 1.1.2 (61.9-64.9 s). 1.7 s were removed from the middle of the pause (8 ms fades, clip re-encoded at 64 kb/s,
+74.91 -> 73.21 s); all words still align. Nothing else to repair.
+Check tricks used this round: a dictionary extended with hand-written phonemes for missing words (undoes, redoes, renames, resize, taskbar, uninstalling, defragmenter, rearranges, callout)
+lets whole-sentence choice grammars run; without it a sentence with an unknown word cannot be parsed.
