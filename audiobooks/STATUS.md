@@ -1,0 +1,67 @@
+# Grade 11 Q2 final exam audiobooks - status (rebuilt 2026-11-29 after a sandbox reset wiped every unpushed file)
+
+## What the user asked for
+- Audiobook narrations of the Grade 11 textbooks for the 2nd quarter final exam, ONE MP3 per subject, delivered as download links (repo branch; Gmail attachments are too small).
+- Exam ranges: Chemistry p1-143, Biology p1-141, Agriculture p1-100, ICT p1-79, Web Design p1-339.
+- DEPTH STANDARD (user correction; condensed narration was rejected): full detail - leave out only review questions, activities and other non-content; speak every detail and term of the content.
+- One file per subject, not split into parts.
+- Chemistry (verbatim): "until u finish chemsistry dont send it once u finish it combine it 1 up to 143 in a single file cleanly" -> DONE, delivered 2026-11-28 (commit 7efa497).
+- Web Design (verbatim, 2026-11-29, with the PDF upload): "here first this then i will give u the next range then another after u finish u merge it all then done"
+  -> narrate the uploaded range first; the user then uploads the next range, then another; when everything is narrated, merge it all into one file.
+  No partial Web Design delivery is asked for; the published summary file stays until the merged file replaces it.
+- After Web Design the earlier plan had redo rounds in full detail (Agriculture p68-100, ICT p37-79, Biology p107-141, Biology p73-106). The user's "then done" may mean these are no longer wanted - ask when Web Design is finished.
+- A reply "continue" = the next round.
+
+## Published (branch arena/a6cf8a54-the-hidden-and-the-manifest, public repo; audiobooks/final/)
+Chemistry-G11-Q2FE-pages-1-143.mp3 (2:10:13, complete) | Biology-...-pages-1-141.mp3 (1:32:36) | Agriculture-...-pages-1-100.mp3 (1:38:57) | ICT-...-pages-1-79.mp3 (0:49:06) |
+WebDesign-G11-Q2FE-pages-1-339.mp3 (0:40:10, mostly a summary, to be replaced) | README.md, manifest.json (segments, chapters, frame counts), notes/ (two Chemistry notes files).
+Link pattern: https://github.com/ykidus053-create/the-hidden-and-the-manifest/raw/refs/heads/arena/a6cf8a54-the-hidden-and-the-manifest/audiobooks/final/<file>
+Gmail links draft (not sent): r-6695795915449681712.
+
+## IMPORTANT - durability
+- On 2026-11-29 the sandbox came back as a fresh clone at the base commit: STATUS.md, text/, tools/ and audio/ (all untracked until then) were LOST. Only what had been pushed survived.
+- From now on: commit and push tools/, STATUS.md, scripts and round clips at the end of EVERY turn. At the start of every turn: git fetch origin <branch> && git merge --ff-only FETCH_HEAD.
+- Kept OUT of the public branch (.gitignore): text/sources/ (extracted page text of the textbook) and the PDFs. The user asked for audio links, not for the book text to be published.
+- The uploaded PDFs live only in /tmp/arena-coding-uploads (gone after a reset). A private copy is kept as a Gmail draft attachment (see Web Design section); if it cannot be fetched back, ask the user to upload again.
+- After a reset reinstall: pip install --break-system-packages pymupdf numpy imageio-ffmpeg pywhispercpp pocketsphinx
+
+## Web Design from the real textbook - IN PROGRESS
+Source: "Web Design and Development, Student Module, Grade 11" (FDRE Ministry of Education, 2024). Modules: I Operate Personal Computer p1; II Access and Analyze Online Information p77;
+III Develop Professional Ethics p261; IV Build Web Pages Using HTML5 p313; V Integrate CSS p449; VI Apply interactivity p572; VII Basic Kaizen p664. Exam range = p1-339.
+Uploaded so far: grade11_web-1-90.pdf = 90 PDF pages = front matter + PRINTED pages 1-79 (pdf index = printed + 8 up to p76; two unnumbered pages; then printed + 10 for p77-79).
+(A second upload, the studocu "WD Module 1" PDF, has the same text for printed p1-67.) Extract with tools/wd_extract.py -> text/sources/WebDesign-printed-p001-079.txt (115,318 chars for p1-79).
+Module I layout: p1 module description; Unit 1 p2-11 (review questions p11); Unit 2 p12-39 (summary p36, review p37-38, practical p39); Unit 3 p40-58 (summary p56, review p56-58);
+Unit 4 p59-70 (summary p68, review p68-70); p71-75 answer key to the self-checks (not read); p76 references (not read); Module II from p77.
+Not read: module instructions, unit coverage and learning-outcome lists, "Dear learners" prompts, self-checks, class work, discussions, practical work, unit review questions, answer keys, references.
+Figures: render the page (pymupdf get_pixmap(dpi=70).save(png)) and look at it with read_file; describe each figure in its own sentence.
+
+| Round | Clips | Printed pages | Sentences | Length | State |
+|---|---|---|---|---|---|
+| 1 | audio/WebDesign-real/round-01/WDR01-01..10.mp3 | p1 to p8, end of section 1.2.2 Back-end development | 92 | 13:26 (806.2 s) | recorded and checked 2026-11-29 |
+| 2 | - | starts at section 1.2.3 Full-stack development (p8); first 30 sentences (p8-10, to the Unit 1 summary) are already written in text/WebDesign-real-scripts/round-02/_sentences.py; then Unit 2 from p12 | - | - | NEXT |
+
+Round 1 check: all 10 clips decode without warnings, MP3 mono 24 kHz 32 kb/s, 15.8-16.2 chars/s, loudness 68.9-69.8 dB. pocketsphinx forced alignment: every word of every sentence placed, in order
+(text/WebDesign-real-scripts/round-01/_align.json has sentence start / end times per clip). Page and section numbers confirmed by free recognition (pages 1-8; 1.1, 1.2, 1.2.1, 1.2.2; 100 / 24 / 76).
+NOT confirmed (forced alignment cannot tell): pronunciation of Vue J S, jQuery, Jango, Laravel, Postgres Q L, Mongo D B, Engine X.
+Estimate: p1-79 needs about 7 more rounds; p1-339 about 25-30 rounds in all. At 32 kb/s a 6.5-7 h file is 94-101 MB and GitHub rejects files over 100 MB - check before the final merge (re-encode lower if needed).
+Voice: voice_id "voice-00" (accepted without a new audition on 2026-11-29).
+Final merge (when all ranges are narrated): ffmpeg concat demuxer, -c copy, ID3 chapters from an FFMETADATA file; replace WebDesign-G11-Q2FE-pages-1-339.mp3; rebuild README.md / manifest.json entries
+for Web Design (the generator make_readme.py was lost in the reset - edit README.md and manifest.json directly or rewrite the generator).
+
+## Tools (audiobooks/tools/)
+- wd_extract.py <pdf> <out.txt>: one text block per printed page.
+- pack.py <_sentences.py> <out dir> <prefix> [N] [LIMIT]: sentences -> N clips of <= LIMIT chars, cut only between sentences; writes <prefix>-NN.txt and _plan.json.
+- ps_align.py <scripts dir> <raw dir> <prefix> <_sentences.py>: pocketsphinx forced alignment per clip; flags sentences whose speed is off. Needs 16 kHz s16le .raw files (ffmpeg -f s16le -ar 16000 -ac 1).
+- ps_numbers.py (same args): free recognition of the number words in page / section markers. A window that cuts a word returns None - retry with other window lengths.
+- whisper: NOT available since the reset. Every ggml model found on GitHub by code search is a Git LFS pointer (133 bytes) and LFS downloads are refused for this token; code search allows about 10 requests a minute.
+  Lost tools that would have to be rewritten if needed: trsegT.py / verify_global.py (whisper pieces + alignment), mp3frames.py (frame-exact MP3 cuts), chem_final.py, make_readme.py, build.py, append_round.py.
+
+## Script conventions (voice faults learned so far)
+- ASCII, one line per clip, no double quotes, <= 1,500 chars per clip, 10 clips per turn, about 16 chars/s.
+- Abbreviations letter by letter with spaces (H T M L, C S S, A P I, I T). Sentences of at least 6 words; very short ones get dropped. A lone letter between commas is dropped.
+- Figure / table numbers with two digits after the point must be written in words ("Figure 2 point fourteen"); decimals in words; page markers inside full sentences and always re-checked.
+- "draught" -> write "draft". Lists of short formulas run together -> name the items.
+- Repairs: re-record the whole sentence at the end of a clip of the next round, splice it in at PCM level inside pauses, re-encode that clip at 64 kb/s, cut the carrier clip losslessly.
+
+## Other Gmail drafts (none sent)
+Older per-round drafts for Agriculture, Chemistry, Biology, ICT and Web Design exist in the user's mailbox; their ids were listed in the lost STATUS.md. The links draft above is the current one.
