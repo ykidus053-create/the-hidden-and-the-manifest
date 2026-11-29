@@ -1,0 +1,18 @@
+Web Design module I - round 5, recorded 2026-11-29 as WDR05-01..10 (14:36, 876.2 s, 104 sentences, 14,167 chars).
+Covers: p36 (disposal guidelines five to eight, closing remark, Unit 2 summary); Unit 3 Operating System and Application Software from p40: key terms, 3.1 Operating Systems and
+Installation, 3.1.1 Introduction to an operating system (p40-41), 3.1.2 Types of operating systems (p41), 3.1.3 Operating system installation with the general outline of sixteen steps
+(p42-44), the Windows 10 installation steps (create the USB with the Media Creation Tool; clean install steps one to fifteen with quick tips and screenshots, p44-48);
+3.2 Application Software Installation and 3.2.1 Types of application software, the first seven of ten types (p49). Round 6 starts with the four sentences already written in
+../round-06/_sentences.py (p50: multimedia, utility and educational software, closing remark), then 3.2.2 Types of software licensing (p50) onward.
+Not read: Unit 2 review questions p37-38, practical demonstration p39, unit coverage and outcome list p40, Self-check 3-2 and the teacher note on p42.
+Book slips: the screenshot under step 14 on p48 repeats the Install now window (left out). Screenshots have no figure numbers; they are described from the page images (pages rendered at 60 dpi).
+Check: all clips decode cleanly, 15.78-16.63 chars/s, 68.8-69.5 dB, longest pause 1.96 s. Forced alignment (tool fixed this turn, see below) places every word of all 104 sentences.
+Numbers heard correctly, each tested with the following words in the grammar: pages 36, 40-49; Unit 2 / Unit 3; sections 3.1, 3.1.3, 3.2, 3.2.1; Windows 10; Drive 0.
+"8 gigabytes": the choice grammar picked "eighty", the alignment score prefers "eight" (0.343 / 0.331) and the word lasts 0.22 s, which fits "eight" - left as is.
+OPEN - re-takes in round 6 (ids 3 and 4 in ../_patch-list.json, pack with tools/pack_dp.py --retakes): "Section 3.1.1" (clip 2, sentence 21) and "Section 3.1.2" (clip 4, first sentence of
+entry 36) - the number phrases are short (0.97 s and 1.07 s; a clean three-part number takes about 1.2 s) and the true reading does not score best. Splice only if the re-take is clearly better.
+Lesson: write EVERY three-part section number in words ("Section 3 point 2 point 2"), as already done for figures and four-part numbers.
+Tool fix (tools/ps_align.py): a number that is spoken as several words used to shift the token list, so the last word(s) of such a sentence were not in the alignment text and the
+"unknown left out" label could name the wrong word; years were aligned digit by digit. Fixed (tokens() keeps each number with its words; 1965 -> nineteen sixty five, 2004 -> two thousand four).
+Rounds 1-5 were re-run with the fixed tool: same result as before (round 2 clips 6, 7, 10 still lose the final word at the clip edge - checked by free recognition earlier).
+Not confirmable with this tool: pronunciation of mac O S, Unix, BIOS, U E F I, My S Q L, Corel Draw, Mozilla.

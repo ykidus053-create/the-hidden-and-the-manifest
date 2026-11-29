@@ -16,24 +16,27 @@ def num(n):
     if n < 20: return [ONES[n]]
     if n < 100: return [TENS[n // 10]] + ([ONES[n % 10]] if n % 10 else [])
     if n < 1000: return [ONES[n // 100], 'hundred'] + (num(n % 100) if n % 100 else [])
+    if n < 10000 and n % 1000 < 100: return [ONES[n // 1000], 'thousand'] + (num(n % 1000) if n % 1000 else [])   # 2004 -> two thousand four
+    if n < 10000: return num(n // 100) + (num(n % 100) if n % 100 >= 10 else (['oh', ONES[n % 100]] if n % 100 else ['hundred']))  # 1965 -> nineteen sixty five
     return [c for d in str(n) for c in num(d)]
-def words(s):
+def tokens(s):
+    """[(raw token, [words]) ...]; an unknown word gets None instead of a word list (it is left out of the alignment text)."""
     out = []
     for tok in re.findall(r"[A-Za-z']+|\d+", s.replace('-', ' ').replace('.', ' ')):
-        if tok.isdigit(): out += num(tok); continue
+        if tok.isdigit(): out.append((tok, num(tok))); continue
         w = tok.lower().strip("'")
-        if w in DICT: out.append(w)
-        elif w.endswith("'s") and w[:-2] in DICT: out.append(w[:-2])
-        else: out.append(None)                       # unknown word: left out of the alignment text
+        if w in DICT: out.append((tok, [w]))
+        elif w.endswith("'s") and w[:-2] in DICT: out.append((tok, [w[:-2]]))
+        else: out.append((tok, None))
     return out
 rep = {}
 for c in range(10):
     name = f'{PRE}-{c+1:02d}'; sent = S[cuts[c]:cuts[c + 1]]
     seq = []; owner = []; unk = []
     for k, s in enumerate(sent):
-        for w, raw in zip(words(s), re.findall(r"[A-Za-z']+|\d+", s.replace('-', ' ').replace('.', ' '))):
-            if w is None: unk.append(raw); continue
-            seq.append(w); owner.append(k)
+        for raw, ws in tokens(s):
+            if ws is None: unk.append(raw); continue
+            for w in ws: seq.append(w); owner.append(k)
     dec = Decoder(samprate=16000, hmm=os.path.join(mp, 'en-us', 'en-us'), dict=os.path.join(mp, 'en-us', 'cmudict-en-us.dict'), loglevel='FATAL', beam=1e-120, wbeam=1e-90, pbeam=1e-120)
     dec.set_align_text(' '.join(seq)); dec.start_utt(); dec.process_raw(open(f'{R}/{name}.raw', 'rb').read(), full_utt=True); dec.end_utt()
     segs = [(g.word, g.start_frame / 100, g.end_frame / 100) for g in dec.seg() if g.word not in ('<sil>', '(NULL)', '<s>', '</s>')]

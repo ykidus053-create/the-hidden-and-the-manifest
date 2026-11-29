@@ -16,5 +16,31 @@
   "sentence_index": 101,
   "why": "middle digit of the figure number unclear: scores prefer 'two point two point seven' (0.460) over 'two point one point seven' (0.414); last digit 7 is right",
   "retake_text": "Figure 2 point 1 point 7, U S B flash drive, shows a small drive with a clear blue body and its silver cap lying beside it."
+ },
+ {
+  "id": 3,
+  "state": "pending",
+  "round": 5,
+  "clip": "WDR05-02",
+  "sentence_index": 21,
+  "why": "section number 3.1.1 unclear: the number phrase lasts 0.97 s (a clean three-part number takes about 1.2 s) and alignment scores prefer 'three point two point one' (0.518) and 'three point one' (0.488) over 'three point one point one' (0.447)",
+  "old_span_s": [
+   80.25,
+   83.54
+  ],
+  "retake_text": "Section 3 point 1 point 1, Introduction to an operating system."
+ },
+ {
+  "id": 4,
+  "state": "pending",
+  "round": 5,
+  "clip": "WDR05-04",
+  "sentence_index": 36,
+  "why": "section number 3.1.2 unclear: scores prefer 'three point two point two' (0.499) over 'three point one point two' (0.451). Only the FIRST sentence of this list entry is replaced (heading), the second sentence stays.",
+  "old_span_s": [
+   13.43,
+   16.54
+  ],
+  "retake_text": "Section 3 point 1 point 2, Types of operating systems."
  }
 ]
