@@ -29,7 +29,8 @@ Gmail links draft (not sent): r-6695795915449681712.
 Source: "Web Design and Development, Student Module, Grade 11" (FDRE Ministry of Education, 2024). Modules: I Operate Personal Computer p1; II Access and Analyze Online Information p77;
 III Develop Professional Ethics p261; IV Build Web Pages Using HTML5 p313; V Integrate CSS p449; VI Apply interactivity p572; VII Basic Kaizen p664. Exam range = p1-339.
 Uploaded so far: grade11_web-1-90.pdf = 90 PDF pages = front matter + PRINTED pages 1-79 (pdf index = printed + 8 up to p76; two unnumbered pages; then printed + 10 for p77-79).
-(A second upload, the studocu "WD Module 1" PDF, has the same text for printed p1-67.) Extract with tools/wd_extract.py -> text/sources/WebDesign-printed-p001-079.txt (115,318 chars for p1-79).
+(A second upload, the studocu "WD Module 1" PDF, has the same text for printed p1-67.)
+Private copy of grade11_web-1-90.pdf: Gmail draft r4382294176473591652 (message id 1a2268ef2944a5cc, attachment, not sent). After a reset: get_message_text on that message for the attachment id, then get_attachment; if the content cannot be brought into the sandbox, ask the user to upload the PDF again. Extract with tools/wd_extract.py -> text/sources/WebDesign-printed-p001-079.txt (115,318 chars for p1-79).
 Module I layout: p1 module description; Unit 1 p2-11 (review questions p11); Unit 2 p12-39 (summary p36, review p37-38, practical p39); Unit 3 p40-58 (summary p56, review p56-58);
 Unit 4 p59-70 (summary p68, review p68-70); p71-75 answer key to the self-checks (not read); p76 references (not read); Module II from p77.
 Not read: module instructions, unit coverage and learning-outcome lists, "Dear learners" prompts, self-checks, class work, discussions, practical work, unit review questions, answer keys, references.
