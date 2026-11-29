@@ -1,0 +1,21 @@
+# Sentences already written but not yet recorded (left over from the previous round). Extend this list for the round.
+S = [
+(100, 'On page 100, the top-level domain, T L D, also called the domain extension, is the part that comes after the name of the website, like dot com.'),
+(100, 'The generic top-level domains, g T L Ds, include dot com for commercial entities, dot org for non-profit organizations, dot net for network-related entities, dot E D U for educational institutions, dot gov for U S government agencies, and dot mil for the U S military.'),
+(100, 'The country code top-level domains, c c T L Ds, include dot E T for Ethiopia, dot U S for the United States, dot U K for the United Kingdom, dot C A for Canada, dot J P for Japan, and dot A U for Australia.'),
+(100, 'The new generic top-level domains include dot app for application-related websites, dot blog for blogs and publications, dot tech for technology-related sites, and dot guru for expert or advice-focused domains.'),
+(100, 'T L Ds categorize websites by purpose, origin, or content. They tell users something about the nature of a website and help to organize the internet into manageable segments, and the choice of a T L D usually depends on the type of content or organization.'),
+(101, 'On page 101, the subfolder is a folder or directory inside the top-most, or main, directory of the site hierarchy.'),
+(101, 'For example, in w w w dot domain dot com slash shoes, the shoes subfolder lies inside the main directory of the website, and like subdomains, subfolders separate website content into logical sections.'),
+(101, 'The slug is the part of a U R L that identifies a specific page or post on a website, and it helps users understand the context and content of the page.'),
+(101, 'From a slug like best baby shampoos, users can tell what the page is about, but some slugs are only numbers, like 7 8 5 3 2 1. The main goal of a slug is to describe the content of the page, so make it descriptive.'),
+(101, 'U R L parameters, or query strings, are the part of a U R L that comes after a question mark. They are made of keys and values, separated by an equal sign.'),
+(101, 'The key tells you what kind of information is being passed, and the value is the actual information.'),
+(101, 'In the example, color is the key and blue is the value, and this parameter applies a filter to the web page so that only blue products are displayed. Several parameters can be added by separating them with an ampersand.'),
+(102, 'On page 102, Figure 1 point 6, U R L structure, shows an address ending in widgets, question mark, colour equals blue, ampersand, sort equals newest, and it labels the start of the parameters, the key, the value, and the separator.'),
+(102, 'Now there are two parameters, color with the value blue and sort with the value newest, so the page shows blue products and sorts them with the newest first.'),
+(102, 'Parameters have four kinds of use. Searching parameters let you search results from the internal search engine of a website.'),
+(102, 'Filtering parameters let you sort and filter listings on category pages, such as products, jobs, hotels, or flights, by attributes like price, availability, size, brand, salary, location, flight time, delivery time, and ratings.'),
+(102, 'Tracking parameters help you track the traffic that comes from your ads and marketing campaigns.'),
+(102, 'Paginating parameters help to organize blog archive pages and forum threads into a series of pages.'),
+]
