@@ -1,0 +1,22 @@
+Web Design Module II - round 8, recorded 2026-11-29 as WDR08-01..10 (14:22, 862.2 s, 96 sentences, 13,714 chars). First round from the second upload
+(grade11_web-90-130.pdf = printed pages 79-119, pdf index = printed - 79).
+Covers: 1.1.2 History of the Internet from the ARPANET sentence (p79 bottom / p80) to today's usage figures (p81); 1.1.3 How the Internet Works (p81-86): devices and endpoints, physical
+network infrastructure, ISPs with the examples and Ethio telecom / Safaricom, protocols and standards (TCP/IP, TCP, IP, DNS, HTTP / HTTPS, SMTP, FTP), clients, web servers, data transmission,
+firewalls and security, IP addresses with IPv4 and IPv6, conclusion; 1.1.4 Applications of the Internet (p86-88): five everyday examples and the eight key applications;
+1.2 Introduction to the World Wide Web and 1.2.1 Definition (p89). Round 9 starts at 1.2.2 The Internet VS The World Wide Web (lower part of p89).
+Wording: retold in the narrator's own sentences (convention since round 7); every heading, name, date, number and list item is kept.
+Not read: Dear Students boxes on p81, p86 and p89; Self-check 1-1 on p88.
+Book slips: the organization is called ARPANET in the book (narration: "an organization the book calls ARPANET, the Advanced Research Projects Agency"); the numbered parts jump from 8 to 10
+(narration: "which the book numbers ten"); "Clints" for clients; the IPv4 example is printed as 92.168.1.1; an unfinished phrase in the list of ISP examples was left out;
+heading 1.2.1 is printed "Definition the World Wide Web".
+Check: all clips decode cleanly, 15.18-16.23 chars/s, 68.8-69.9 dB. Forced alignment places every word of all 96 sentences. The "fast" first sentence of clip 9 is complete (forced grammar with
+optional parts keeps every word).
+Numbers confirmed: pages 81-89; sections 1.1.3, 1.1.4, 1.2, 1.2.1; October 29, 1969; the 1970s; 1972; 1986; 1991; May 1995; Windows 98; three billion; 7 point 5 billion; 500 billion; 2030;
+32-bit; 4 point 3 billion; 128-bit; fifteen minutes; part numbers; I P versions 4 and 6; 8.8.8.8; 2001 / 0 D B 8 / eight groups of four.
+The voice reads long numbers in addresses the short way: 172.217.9.206 is spoken "one seventy-two dot two seventeen dot nine dot two oh six" and 92.168.1.1 "ninety-two dot one sixty-eight dot
+one dot one" (confirmed by free number-word recognition and by scores; grammars that expect "one hundred seventy two" fail on them).
+Narrow-window score tests gave false alarms for "Windows 98" and for the address numbers; whole-sentence scores and free number-word recognition (grammar: sentence words + a loop over
+number words) settled them. Use those two methods first.
+Not separable by this tool: the opener "Page 80" (eighty / eighteen score the same; the word lasts 0.35 s, like the other "eighty" openers of 0.18-0.32 s) - left as is.
+Edit after recording: a 2.45 s pause in WDR08-02 (72.0-74.5 s) was cut to 1.3 s with the new tools/trim_pause.py (clip re-encoded at 64 kb/s, 88.08 -> 86.92 s). Nothing else to repair.
+Not confirmable: pronunciation of ARPANET, N S F net, CompuServe, Deutsche Telekom, Ethio telecom, Safaricom, I MAP, Udemy, Venmo.
