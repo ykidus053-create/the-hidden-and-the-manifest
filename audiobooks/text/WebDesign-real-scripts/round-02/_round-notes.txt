@@ -1,0 +1,12 @@
+Web Design module I - round 2, recorded 2026-11-29 as WDR02-01..10 (14:30, 870.2 s, 106 sentences, 13,898 chars).
+Covers: section 1.2.3 Full-stack development (p8-9), Unit 1 summary (p10); Unit 2 from p12: 2.1 Introduction to Computer, peripherals, buses, slots (PCI, PCI Express, AGP),
+cards (video, sound, network), external connections (USB, FireWire, PS/2), devices: removable and non-removable storage (p18). Round 3 starts with input devices (p18 bottom).
+Not read: Self-check 1-3, unit review questions p11, unit coverage / outcome list p12.
+Book slips: p17 prints "Firmware" where FireWire is meant (said so in the narration); figure number 2.1.3 is used twice (graphics card p15, network card p16; said so).
+Check: all clips decode cleanly, 15.65-16.19 chars/s, 68.8-69.9 dB. Forced alignment: every sentence present and in order (clips 6 and 7 needed the last word left off - the aligner
+loses the final word at the clip edge; free recognition of the tail confirmed both last sentences are complete). S47 (clip 5) is just fast, words evenly placed.
+Numbers confirmed: section 1.2.3, 2.1; pages 9, 10, 12-18; figures 2.1.1, 2.1.2, 2.1.3 (twice), 2.1.5, 2.1.6; 2004 ("two thousand four"); 128 MB / 2 GB; 48-bit; 64 MB / 32 GB; thirteen ninety-four.
+OPEN: "Figure 2.1.4" (clip 8, S82) and "Figure 2.1.7" (clip 10, S101) - the middle digit may have been spoken as "two"; last digit right. Re-takes are in ../_patch-list.json:
+put each as the LAST sentence of a round-3 clip, compare by the same scoring, splice only if the new take is clearly better.
+Lesson: three-part figure numbers ("2.1.4") are not safe as digits either - from round 3 on write "Figure 2 point 1 point 8".
+Not confirmable with forced alignment: pronunciation of names (Postgres Q L, Mongo D B, RAM DAC, HANA, i Link, Blu-ray).
